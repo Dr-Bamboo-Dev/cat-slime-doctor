@@ -12,11 +12,12 @@ height = 1.8496094
 physics_interpolation_mode = 1
 script = ExtResource("1_8afob")
 
-[node name="CameraController" type="Node3D" parent="." unique_id=451361065 node_paths=PackedStringArray("player", "camera")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6448959, 0)
+[node name="CameraController" type="Node3D" parent="." unique_id=451361065 node_paths=PackedStringArray("player", "camera", "raycast")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5425202, 0)
 script = ExtResource("2_dovo2")
 player = NodePath("..")
 camera = NodePath("Camera3D")
+raycast = NodePath("RayCast3D")
 
 [node name="Camera3D" type="Camera3D" parent="CameraController" unique_id=2046189343]
 physics_interpolation_mode = 2
@@ -31,28 +32,6 @@ shape = SubResource("CapsuleShape3D_of6l5")
 [node name="jaret_full" parent="." unique_id=1428202799 instance=ExtResource("3_gmlin")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 visible = false
-
-[node name="Skeleton3D" parent="jaret_full/Armature" parent_id_path=PackedInt32Array(1428202799, 1365234266) index="1" unique_id=126552809]
-bones/0/position = Vector3(-0.0076996298, 0.76368135, 0.038678106)
-bones/0/rotation = Quaternion(-0.039099205, -0.00038022097, -0.0096814325, 0.99918836)
-bones/1/rotation = Quaternion(0.0055094217, -0.00040900597, 0.0015221154, 0.99998367)
-bones/2/rotation = Quaternion(0.108276345, 0.00061902805, 0.020109694, 0.9939172)
-bones/3/rotation = Quaternion(-0.005263605, 0.013234832, -0.7971098, 0.6036665)
-bones/4/rotation = Quaternion(-0.040330097, 0.086543635, -0.5046385, 0.85803473)
-bones/5/rotation = Quaternion(0.16538157, 0.18418333, -0.1026637, 0.9634239)
-bones/6/rotation = Quaternion(0.02999949, 0.7036412, -0.06295017, 0.7071255)
-bones/7/rotation = Quaternion(-0.0399199, 0.013204851, 0.81063825, 0.58403575)
-bones/8/rotation = Quaternion(-0.065925054, 0.10064533, 0.53516966, 0.83613265)
-bones/9/rotation = Quaternion(0.13099068, -0.019263523, 0.10583197, 0.9855303)
-bones/10/rotation = Quaternion(-0.093512364, -0.68157727, 0.18963285, 0.7005335)
-bones/11/position = Vector3(0.11504544, 0.7840565, 0.016036881)
-bones/11/rotation = Quaternion(0.7648692, 0.06893209, 0.63798594, 0.056545578)
-bones/12/rotation = Quaternion(-0.011913795, -0.006308474, 0.101096615, 0.99478537)
-bones/13/rotation = Quaternion(-0.016897554, 0.049977317, -0.6764759, 0.73457277)
-bones/14/position = Vector3(-0.09747253, 0.7840565, 0.016036874)
-bones/14/rotation = Quaternion(0.7690167, 0.012290596, 0.6312188, 0.10012635)
-bones/15/rotation = Quaternion(0.072227195, 0.0045880796, 0.07676042, 0.99441946)
-bones/16/rotation = Quaternion(-0.20031406, 0.18098263, -0.62533075, 0.7321756)
 
 [node name="AnimationPlayer" parent="jaret_full" index="1" unique_id=1270951483]
 autoplay = &"idle"

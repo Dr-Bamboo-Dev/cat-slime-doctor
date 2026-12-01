@@ -59,7 +59,7 @@ scene={
 "blender/nodes/custom_properties": true,
 "blender/nodes/modifiers": 1,
 "blender/nodes/punctual_lights": true,
-"blender/nodes/visible": 0,
+"blender/nodes/visible": 1,
 "gltf/naming_version": 2,
 "gltf/texture_map_mode": 1,
 "import_script/path": "",
