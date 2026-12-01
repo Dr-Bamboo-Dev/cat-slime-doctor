@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bsx7g1bw8vcgp"]
+
+[ext_resource type="Texture2D" uid="uid://cfafcx3dnnqbo" path="res://assets/textures/test_texture_gray.png" id="1_y1cog"]
+
+[resource]
+shading_mode = 0
+albedo_texture = ExtResource("1_y1cog")
+uv1_triplanar = true
