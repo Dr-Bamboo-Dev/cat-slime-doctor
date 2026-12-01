@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cjdj11bd1x60r"]
+
+[resource]
+resource_name = "fridge"
+albedo_color = Color(0.91138774, 0.91138774, 0.91138774, 1)
+roughness = 0.5

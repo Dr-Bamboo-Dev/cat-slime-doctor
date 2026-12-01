@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://0f61ikxveqjb"]
+
+[resource]
+resource_name = "cat_tree"
+albedo_color = Color(0.6075947, 0.6075947, 0.6075947, 1)
+roughness = 0.5

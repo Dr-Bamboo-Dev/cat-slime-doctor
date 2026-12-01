@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ccx06vvg0j7fy"]
+
+[resource]
+resource_name = "microwave"
+albedo_color = Color(0.18986712, 0.18986712, 0.18986712, 1)
+roughness = 0.5

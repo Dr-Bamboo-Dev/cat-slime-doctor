@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://lkqo1jb6a2gi"]
+
+[resource]
+resource_name = "counter"
+albedo_color = Color(0.67087644, 0.58740616, 0.47537753, 1)
+roughness = 0.5

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d285n5acfbee4"]
+
+[resource]
+resource_name = "door"
+albedo_color = Color(0.51264846, 0.3579161, 0.32047755, 1)
+roughness = 0.5
