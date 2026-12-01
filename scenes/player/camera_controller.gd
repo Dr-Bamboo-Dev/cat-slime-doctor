@@ -35,8 +35,3 @@ func _process(_delta: float) -> void:
 
 	pan_amount = 0.0
 	tilt_amount = 0.0
-
-
-func _tween_fov(new_fov: float) -> void:
-	var tween: Tween = get_tree().create_tween()
-	tween.tween_property(camera, "fov", new_fov, 0.3)
