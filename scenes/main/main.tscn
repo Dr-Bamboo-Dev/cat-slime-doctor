@@ -58,7 +58,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.82773495)
 script = ExtResource("2_l3cfh")
 
 [node name="Player" parent="." unique_id=369868341 instance=ExtResource("3_6q06x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.309259, 0.039689958, 2.691092)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.003986, 0.02588123, 0.40197146)
 
 [node name="RootInputManager" type="Node" parent="." unique_id=270997427]
 script = ExtResource("4_l3cfh")

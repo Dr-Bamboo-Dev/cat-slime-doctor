@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://vb1kt8ps3a64"]
+
+[resource]
+resource_name = "blanket"
+cull_mode = 2
+albedo_color = Color(0.8980858, 0.6833412, 0.94934964, 1)
+roughness = 0.5
