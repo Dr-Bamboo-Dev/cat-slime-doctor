@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://djjucp5vpk538"]
+
+[ext_resource type="Texture2D" uid="uid://b2emwutttl0rp" path="res://assets/models/jaret_full_texture-atlas1.png" id="1_j7iaa"]
+
+[resource]
+resource_name = "texture_atlas"
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("1_j7iaa")
+metadata/_gltf_primary_texture_coord = 0

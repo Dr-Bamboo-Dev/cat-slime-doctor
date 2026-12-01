@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bi2iwixgs3tic"]
+
+[ext_resource type="Texture2D" uid="uid://bo5ybd0vnagvy" path="res://assets/models/jaret_full_jaret-neutral.jpg" id="1_g4jj6"]
+
+[resource]
+resource_name = "jaret"
+cull_mode = 2
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_g4jj6")
+metadata/_gltf_primary_texture_coord = 0
