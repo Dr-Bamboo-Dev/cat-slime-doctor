@@ -3,5 +3,4 @@
 [ext_resource type="Texture2D" uid="uid://cfafcx3dnnqbo" path="res://assets/textures/test_texture_gray.png" id="1_y1cog"]
 
 [resource]
-shading_mode = 0
 albedo_texture = ExtResource("1_y1cog")
