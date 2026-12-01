@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cs17x7t6egyvn"]
+
+[ext_resource type="PackedScene" uid="uid://dqc7srikx04ut" path="res://assets/models/jaret_full.glb" id="1_5y8gn"]
+[ext_resource type="PackedScene" uid="uid://dkucgljgglw81" path="res://scenes/items/fish/fish.tscn" id="2_3xtlf"]
+
+[node name="ItemTest" type="Node3D" unique_id=34120419]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2053872803]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="jaret_full" parent="." unique_id=254835238 instance=ExtResource("1_5y8gn")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=289298571]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1635150435]
+transform = Transform3D(1, 0, 0, 0, 0.81846595, 0.57455504, 0, -0.57455504, 0.81846595, 0.6791277, 1.6213936, 0.8974724)
+
+[node name="Fish" parent="." unique_id=1539696302 instance=ExtResource("2_3xtlf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.627678, 1.362277, 0.2385662)

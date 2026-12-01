@@ -23,7 +23,6 @@ func _handle_movement(delta: float) -> void:
 		delta * ACCELERATION
 	)
 	
-	print(target_velocity)
 	target_velocity.y = velocity.y
 	velocity = target_velocity
 	move_and_slide()

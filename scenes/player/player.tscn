@@ -12,10 +12,6 @@ height = 1.8496094
 physics_interpolation_mode = 1
 script = ExtResource("1_8afob")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=310922589]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8892211, 0)
-shape = SubResource("CapsuleShape3D_of6l5")
-
 [node name="CameraController" type="Node3D" parent="." unique_id=451361065 node_paths=PackedStringArray("player", "camera")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6448959, 0)
 script = ExtResource("2_dovo2")
@@ -28,11 +24,15 @@ physics_interpolation_mode = 2
 [node name="RayCast3D" type="RayCast3D" parent="CameraController" unique_id=254067436]
 target_position = Vector3(0, 0, -3)
 
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=310922589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8892211, 0)
+shape = SubResource("CapsuleShape3D_of6l5")
+
 [node name="jaret_full" parent="." unique_id=1428202799 instance=ExtResource("3_gmlin")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 visible = false
 
-[node name="Skeleton3D" parent="jaret_full/Armature" parent_id_path=PackedInt32Array(1428202799, 124706398) index="1" unique_id=1766617752]
+[node name="Skeleton3D" parent="jaret_full/Armature" parent_id_path=PackedInt32Array(1428202799, 1365234266) index="1" unique_id=126552809]
 bones/0/position = Vector3(-0.0076996298, 0.76368135, 0.038678106)
 bones/0/rotation = Quaternion(-0.039099205, -0.00038022097, -0.0096814325, 0.99918836)
 bones/1/rotation = Quaternion(0.0055094217, -0.00040900597, 0.0015221154, 0.99998367)
@@ -54,7 +54,7 @@ bones/14/rotation = Quaternion(0.7690167, 0.012290596, 0.6312188, 0.10012635)
 bones/15/rotation = Quaternion(0.072227195, 0.0045880796, 0.07676042, 0.99441946)
 bones/16/rotation = Quaternion(-0.20031406, 0.18098263, -0.62533075, 0.7321756)
 
-[node name="AnimationPlayer" parent="jaret_full" index="1" unique_id=127076429]
+[node name="AnimationPlayer" parent="jaret_full" index="1" unique_id=1270951483]
 autoplay = &"idle"
 
 [editable path="jaret_full"]
