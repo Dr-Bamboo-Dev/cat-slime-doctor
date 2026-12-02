@@ -1,0 +1,69 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://13lpu2ywkxns"
+path="res://.godot/imported/ice-pack.glb-e3169088cbf55b746ea5e58d0c986be2.scn"
+
+[deps]
+
+source_file="res://scenes/items/ice-pack/ice-pack.glb"
+dest_files=["res://.godot/imported/ice-pack.glb-e3169088cbf55b746ea5e58d0c986be2.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=1
+materials/extract_format=0
+materials/extract_path="res://assets/materials"
+_subresources={
+"materials": {
+"Cap": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/Cap.tres",
+"use_external/path": "uid://vmkbylb28odj"
+},
+"Fabric": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/Fabric.tres",
+"use_external/path": "uid://bv50avj87xcc6"
+}
+},
+"meshes": {
+"ice-pack_Circle": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://scenes/items/ice-pack/ice-pack.res",
+"save_to_file/path": "uid://b76vv2ckb5gwq"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

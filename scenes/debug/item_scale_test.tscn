@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bv7pwu0ukppvv" path="res://scenes/items/tuna_can/tuna_can.tscn" id="3_aap84"]
 [ext_resource type="PackedScene" uid="uid://t1ixhdcedg1s" path="res://scenes/items/milk/milk.tscn" id="4_wderm"]
 [ext_resource type="PackedScene" uid="uid://co5as1604xrpc" path="res://scenes/items/baby_bottle/baby_bottle.tscn" id="5_ato15"]
+[ext_resource type="PackedScene" uid="uid://dofyqwrdlil2p" path="res://scenes/items/ice-pack/ice_pack.tscn" id="6_beyum"]
 
 [node name="ItemScaleTest" type="Node3D" unique_id=288020480]
 
@@ -21,3 +22,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8581138, 1.334764, 0.14715
 
 [node name="BabyBottle" parent="." unique_id=1875162152 instance=ExtResource("5_ato15")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.626234, 1.3131957, 0.13224411)
+
+[node name="IcePack" parent="." unique_id=822881744 instance=ExtResource("6_beyum")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0082426965, 1.7851378, -0.009127498)
