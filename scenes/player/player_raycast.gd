@@ -16,17 +16,20 @@ func _process(_delta: float) -> void:
 		elif "MicrowaveDoor" in collider_parent.name:
 			_handle_door(collider, deg_to_rad(-136.0))
 		elif "SinkFaucetKnob" in collider_parent.name:
-			_handle_sink(collider)
+			if "SinkFaucetKnobLeft" in collider_parent.name:
+				_handle_sink(collider, deg_to_rad(70.0))
+			else:
+				_handle_sink(collider, deg_to_rad(-70.0))
 
 
-func _handle_sink(knob: Node3D) -> void:
+func _handle_sink(knob: Node3D, max_rotation: float) -> void:
 	if Input.is_action_just_pressed("interact"):
 		var knob_mesh: MeshInstance3D = knob.get_parent() as MeshInstance3D
 		var knob_body: StaticBody3D = knob as StaticBody3D
 		knob_body.set_collision_layer_value(1, false)
 		var tween: Tween = get_tree().create_tween()
-		var target_rotation: float = 0.0 if knob_mesh.rotation.z != 0.0 else deg_to_rad(90.0)
-		tween.tween_property(knob_mesh, "rotation:z", target_rotation, 0.4)
+		var target_rotation: float = 0.0 if knob_mesh.rotation.y != 0.0 else max_rotation
+		tween.tween_property(knob_mesh, "rotation:y", target_rotation, 0.4)
 
 		await tween.finished
 		knob_body.set_collision_layer_value(1, true)
