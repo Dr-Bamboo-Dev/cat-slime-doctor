@@ -23,6 +23,7 @@ raycast = NodePath("RayCast3D")
 
 [node name="Camera3D" type="Camera3D" parent="CameraController" unique_id=2046189343]
 physics_interpolation_mode = 2
+fov = 60.0
 
 [node name="RayCast3D" type="RayCast3D" parent="CameraController" unique_id=254067436]
 target_position = Vector3(0, 0, -5)

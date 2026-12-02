@@ -18,7 +18,7 @@ func _handle_door(door: Node3D, max_rotation: float) -> void:
 		var target_rotation: float = deg_to_rad(0.0)
 		if door_mesh.rotation.y == deg_to_rad(0.0):
 			target_rotation = max_rotation
-		tween.tween_property(door_mesh, "rotation:y", target_rotation, 0.1)
+		tween.tween_property(door_mesh, "rotation:y", target_rotation, 0.4)
 	
 		await tween.finished
 		door_body.set_collision_layer_value(1, true)
