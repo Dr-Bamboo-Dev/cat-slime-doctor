@@ -14,6 +14,11 @@ sky_material = SubResource("ProceduralSkyMaterial_ow5a4")
 [sub_resource type="Environment" id="Environment_yyfjg"]
 background_mode = 2
 sky = SubResource("Sky_hujxm")
+tonemap_mode = 4
+adjustment_enabled = true
+adjustment_brightness = 1.12
+adjustment_contrast = 0.925
+adjustment_saturation = 1.27
 
 [node name="Main" type="Node3D" unique_id=790361966]
 
