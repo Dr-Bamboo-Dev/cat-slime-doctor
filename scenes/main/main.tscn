@@ -20,13 +20,22 @@ adjustment_brightness = 1.12
 adjustment_contrast = 0.925
 adjustment_saturation = 1.27
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vdlbn"]
+albedo_color = Color(0.5233333, 1, 0.35000002, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_of6l5"]
+material = SubResource("StandardMaterial3D_vdlbn")
+size = Vector3(70.3298, 1, 73.52624)
+
 [node name="Main" type="Node3D" unique_id=790361966]
 
 [node name="Environment" type="Node3D" parent="." unique_id=784983624]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" unique_id=1876496025]
-transform = Transform3D(0.14188783, -0.5003921, 0.8540935, -0.08715616, 0.8531568, 0.5143222, -0.9860385, -0.14741558, 0.0774403, 17.489346, 0, 0)
+transform = Transform3D(-0.5384279, 0.6687807, 0.51266736, 0.7903037, 0.18963805, 0.58262974, 0.2924303, 0.71886706, -0.63064635, 17.489346, 0, 0)
+light_color = Color(1, 0.90588236, 0.8117647, 1)
 shadow_enabled = true
+shadow_blur = 2.98
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Environment" unique_id=132968214]
 environment = SubResource("Environment_yyfjg")
@@ -35,7 +44,7 @@ environment = SubResource("Environment_yyfjg")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Environment" unique_id=1305404186]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.396052, 2.6222641, 7.0247216)
-light_color = Color(1, 1, 0.93333334, 1)
+light_color = Color(0.94, 0.88407004, 0.7802, 1)
 light_energy = 2.267
 light_size = 0.337
 light_specular = 0.0
@@ -43,11 +52,15 @@ omni_range = 10.935625
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="Environment" unique_id=96504289]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4257393, 2.4100657, 2.5418437)
-light_color = Color(1, 1, 0.93333334, 1)
+light_color = Color(0.9411765, 0.88235295, 0.78039217, 1)
 light_energy = 2.267
 light_size = 0.337
 light_specular = 0.0
 omni_range = 10.935625
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Environment" unique_id=467128635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7983265, -0.5962956, 6.654854)
+mesh = SubResource("BoxMesh_of6l5")
 
 [node name="Player" parent="." unique_id=369868341 instance=ExtResource("3_6q06x")]
 transform = Transform3D(0.0885226, 0, 0.99607414, 0, 1, 0, -0.99607414, 0, 0.0885226, 9.003986, 0.02588123, 7.3683577)
