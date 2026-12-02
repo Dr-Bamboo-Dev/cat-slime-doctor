@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://1f5jqrwgh8di"]
+
+[resource]
+resource_name = "fridge_handle"
+cull_mode = 2
+albedo_color = Color(0.46201545, 0.46201545, 0.46201545, 1)
+roughness = 0.5
