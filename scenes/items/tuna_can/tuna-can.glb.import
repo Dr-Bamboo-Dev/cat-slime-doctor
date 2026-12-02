@@ -1,0 +1,102 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://bfrat7s4g1e2k"
+path="res://.godot/imported/tuna-can.glb-b08ed493278fd8ed2523ecd48d1f6199.scn"
+
+[deps]
+
+source_file="res://scenes/items/tuna_can/tuna-can.glb"
+dest_files=["res://.godot/imported/tuna-can.glb-b08ed493278fd8ed2523ecd48d1f6199.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=1
+materials/extract_format=0
+materials/extract_path="res://assets/materials"
+_subresources={
+"materials": {
+"Can": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/Can.tres",
+"use_external/path": "uid://cbl08s8vklrbf"
+},
+"Label": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/Label.tres",
+"use_external/path": "uid://sw4y0pivu05l"
+},
+"Shade": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/Shade.tres",
+"use_external/path": "uid://c8q3u76odv4ba"
+},
+"Shade.001": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/Shade.001.tres",
+"use_external/path": "uid://b8qgrl620vir4"
+},
+"Tab": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/Tab.tres",
+"use_external/path": "uid://2yh6grggb37p"
+}
+},
+"meshes": {
+"tuna-can_Cylinder": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna-can.res",
+"save_to_file/path": "uid://d3646a3p7m7gd"
+},
+"tuna-can_Cylinder_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna-can_Cylinder_001.res",
+"save_to_file/path": "uid://cq2atlxtfh1kc"
+},
+"tuna-can_Vert_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna-can_Vert_001.res",
+"save_to_file/path": "uid://dxegjx7f2jm08"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1
