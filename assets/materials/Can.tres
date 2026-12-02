@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cbl08s8vklrbf"]
+
+[resource]
+resource_name = "Can"
+cull_mode = 2
+albedo_color = Color(0.63923615, 0.63923615, 0.63923615, 1)
+metallic = 0.64615387
+roughness = 0.5

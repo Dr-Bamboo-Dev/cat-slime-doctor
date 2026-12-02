@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://de0gur1i74yct"]
+
+[ext_resource type="PackedScene" uid="uid://dqc7srikx04ut" path="res://assets/models/jaret_full.glb" id="1_5b055"]
+[ext_resource type="PackedScene" uid="uid://b4perfmqd7vo7" path="res://scenes/items/fish/Fish.tscn" id="2_aap84"]
+[ext_resource type="PackedScene" uid="uid://bv7pwu0ukppvv" path="res://scenes/items/tuna_can/tuna_can.tscn" id="3_aap84"]
+[ext_resource type="PackedScene" uid="uid://t1ixhdcedg1s" path="res://scenes/items/milk/milk.tscn" id="4_wderm"]
+
+[node name="ItemScaleTest" type="Node3D" unique_id=288020480]
+
+[node name="jaret_full" parent="." unique_id=254835238 instance=ExtResource("1_5b055")]
+
+[node name="Fish" parent="." unique_id=1384179490 instance=ExtResource("2_aap84")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5953992, 1.2791817, 0.23715448)
+
+[node name="TunaCan" parent="." unique_id=358516182 instance=ExtResource("3_aap84")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8763476, 1.2949612, 0.11863229)
+
+[node name="Milk" parent="." unique_id=1328994526 instance=ExtResource("4_wderm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8581138, 1.334764, 0.14715713)

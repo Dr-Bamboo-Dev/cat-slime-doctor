@@ -127,6 +127,12 @@ interact={
 3d_physics/layer_1="environment"
 3d_physics/layer_2="player"
 
+[layer_names]
+
+3d_physics/layer_1="Walls"
+3d_physics/layer_2="Player"
+3d_physics/layer_3="Items"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
