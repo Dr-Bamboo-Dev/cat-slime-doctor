@@ -83,7 +83,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna-can_Cylinder_001.res",
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna-can-lid.res",
 "save_to_file/path": "uid://cq2atlxtfh1kc"
 },
 "tuna-can_Vert_001": {
@@ -92,7 +92,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna-can_Vert_001.res",
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna-can-tab.res",
 "save_to_file/path": "uid://dxegjx7f2jm08"
 }
 }
