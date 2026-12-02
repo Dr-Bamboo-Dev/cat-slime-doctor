@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bv50avj87xcc6"]
+
+[resource]
+resource_name = "Fabric"
+cull_mode = 2
+albedo_color = Color(0.09062531, 0.16509938, 0.34176192, 1)
+roughness = 0.75384617
