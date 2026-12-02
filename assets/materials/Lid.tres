@@ -3,5 +3,5 @@
 [resource]
 resource_name = "Lid"
 cull_mode = 2
-albedo_color = Color(0.7341566, 0.21517333, 0.14398845, 1)
+albedo_color = Color(0.53999996, 0.80066663, 1, 1)
 roughness = 0.5

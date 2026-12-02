@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bioi01f77p53b"]
+
+[resource]
+resource_name = "Bottle"
+transparency = 4
+cull_mode = 2
+albedo_color = Color(1, 1, 1, 0.23137255)
+roughness = 0.24615385

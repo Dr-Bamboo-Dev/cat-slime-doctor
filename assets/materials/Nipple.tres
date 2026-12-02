@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dpgx7qlygj4r1"]
+
+[resource]
+resource_name = "Nipple"
+cull_mode = 2
+albedo_color = Color(0.79746914, 0.5991467, 0.16787483, 1)
+roughness = 0.5
