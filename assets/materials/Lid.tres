@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cvy6eyj1scspl"]
+
+[resource]
+resource_name = "Lid"
+cull_mode = 2
+albedo_color = Color(0.7341566, 0.21517333, 0.14398845, 1)
+roughness = 0.5

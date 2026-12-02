@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://sw4y0pivu05l"]
+
+[resource]
+resource_name = "Label"
+cull_mode = 2
+albedo_color = Color(0.24678639, 0.46596706, 0.90633947, 1)
+roughness = 0.5

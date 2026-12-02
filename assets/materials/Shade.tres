@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c8q3u76odv4ba"]
+
+[resource]
+resource_name = "Shade"
+cull_mode = 2
+albedo_color = Color(0.5442971, 0.5442971, 0.5442971, 1)
+metallic = 0.75384617
+roughness = 0.5

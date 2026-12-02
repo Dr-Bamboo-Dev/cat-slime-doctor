@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://2yh6grggb37p"]
+
+[resource]
+resource_name = "Tab"
+cull_mode = 2
+albedo_color = Color(0.60126597, 0.60126597, 0.60126597, 1)
+roughness = 0.5
