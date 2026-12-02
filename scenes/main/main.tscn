@@ -29,33 +29,23 @@ environment = SubResource("Environment_yyfjg")
 [node name="room" parent="Environment" unique_id=1116255017 instance=ExtResource("1_k2fmo")]
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Environment" unique_id=1305404186]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8087006, 2.9082851, -0.33799303)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.396052, 2.6222641, 7.0247216)
+light_color = Color(1, 1, 0.93333334, 1)
 light_energy = 2.267
 light_size = 0.337
+light_specular = 0.0
 omni_range = 10.935625
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="Environment" unique_id=96504289]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62069863, 3.1062927, -0.18426299)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4257393, 2.4100657, 2.5418437)
+light_color = Color(1, 1, 0.93333334, 1)
 light_energy = 2.267
 light_size = 0.337
-omni_range = 10.935625
-
-[node name="OmniLight3D4" type="OmniLight3D" parent="Environment" unique_id=1275916465]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62069863, 3.1062927, 6.695003)
-light_energy = 2.267
-light_size = 0.337
-omni_range = 10.935625
-
-[node name="OmniLight3D3" type="OmniLight3D" parent="Environment" unique_id=1962010185]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.907654, 3.1062927, 5.6280737)
-light_energy = 2.267
-light_size = 0.337
+light_specular = 0.0
 omni_range = 10.935625
 
 [node name="Player" parent="." unique_id=369868341 instance=ExtResource("3_6q06x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.003986, 0.02588123, 0.40197146)
+transform = Transform3D(0.0885226, 0, 0.99607414, 0, 1, 0, -0.99607414, 0, 0.0885226, 9.003986, 0.02588123, 7.3683577)
 
 [node name="RootInputManager" type="Node" parent="." unique_id=270997427]
 script = ExtResource("4_l3cfh")
-
-[editable path="Environment/room"]
