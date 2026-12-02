@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://4g43h5qrl88f"]
 
 [ext_resource type="PackedScene" uid="uid://dh2n5risntr85" path="res://assets/models/room.blend" id="1_k2fmo"]
-[ext_resource type="Script" uid="uid://bm3o715pdt264" path="res://scenes/main/door_area.gd" id="2_l3cfh"]
 [ext_resource type="PackedScene" uid="uid://c8ntps14dd8um" path="res://scenes/player/player.tscn" id="3_6q06x"]
 [ext_resource type="Script" uid="uid://dqmfvt4srs46" path="res://scenes/main/root_input_manager.gd" id="4_l3cfh"]
 
@@ -52,10 +51,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.907654, 3.1062927, 5.628073
 light_energy = 2.267
 light_size = 0.337
 omni_range = 10.935625
-
-[node name="DoorArea" type="Area3D" parent="." unique_id=1753201058]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.82773495)
-script = ExtResource("2_l3cfh")
 
 [node name="Player" parent="." unique_id=369868341 instance=ExtResource("3_6q06x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.003986, 0.02588123, 0.40197146)

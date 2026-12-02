@@ -3,14 +3,25 @@ extends RayCast3D
 func _process(_delta: float) -> void:
 	var collider: Node3D = get_collider()
 	if collider:
-		if "Door" in collider.get_parent().name:
-			_handle_door(collider.get_parent())
+		if "PantryDoor" in collider.get_parent().name:
+			_handle_door(collider, deg_to_rad(100.0))
+		elif "FridgeDoor" in collider.get_parent().name:
+			_handle_door(collider, deg_to_rad(-100.0))
 
 
-func _handle_door(door: Node3D) -> void:
+func _handle_door(door: Node3D, max_rotation: float) -> void:
+	var door_body: StaticBody3D = door as StaticBody3D
+	var door_mesh: MeshInstance3D = door.get_parent() as MeshInstance3D
+	
 	if Input.is_action_just_pressed("interact"):
+		door_body.set_collision_layer_value(1, false)
 		var tween: Tween = get_tree().create_tween()
 		var target_rotation: float = deg_to_rad(0.0)
-		if door.rotation.y == deg_to_rad(0.0):
-			target_rotation = deg_to_rad(100.0)
-		tween.tween_property(door, "rotation:y", target_rotation, 0.1)
+		if door_mesh.rotation.y == deg_to_rad(0.0):
+			target_rotation = max_rotation
+		tween.tween_property(door_mesh, "rotation:y", target_rotation, 0.1)
+	
+		await tween.finished
+		door_body.set_collision_layer_value(1, true)
+		
+	
