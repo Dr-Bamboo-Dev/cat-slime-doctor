@@ -3,10 +3,16 @@ extends RayCast3D
 func _process(_delta: float) -> void:
 	var collider: Node3D = get_collider()
 	if collider:
-		if "PantryDoor" in collider.get_parent().name:
+		var collider_parent: Node3D = collider.get_parent()
+		if "PantryDoor" in collider_parent.name:
 			_handle_door(collider, deg_to_rad(100.0))
-		elif "FridgeDoor" in collider.get_parent().name:
+		elif "FridgeDoor" in collider_parent.name:
 			_handle_door(collider, deg_to_rad(-100.0))
+		elif "CupboardDoor" in collider_parent.name:
+			if "Left" in collider_parent.name:
+				_handle_door(collider, deg_to_rad(-100.0))
+			else:
+				_handle_door(collider, deg_to_rad(100.0))
 
 
 func _handle_door(door: Node3D, max_rotation: float) -> void:
