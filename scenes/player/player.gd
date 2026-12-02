@@ -1,6 +1,6 @@
 class_name Player extends CharacterBody3D
 
-const SPEED: float = 7.444
+const SPEED: float = 5.12
 const ACCELERATION: float = 20.0
 
 

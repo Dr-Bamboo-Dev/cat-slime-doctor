@@ -39,4 +39,20 @@ visible = false
 [node name="AnimationPlayer" parent="jaret_full" index="1" unique_id=1270951483]
 autoplay = &"idle"
 
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1971576374]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1117819165]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1.5
+offset_top = -1.5
+offset_right = 1.5
+offset_bottom = 1.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
 [editable path="jaret_full"]

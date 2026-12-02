@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dy6ndg7ls1ohk"]
+
+[resource]
+resource_name = "floor"
+cull_mode = 2
+albedo_color = Color(0.354419, 0.275755, 0.25851655, 1)

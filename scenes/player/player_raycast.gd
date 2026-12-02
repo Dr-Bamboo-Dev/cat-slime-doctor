@@ -10,10 +10,9 @@ func _process(_delta: float) -> void:
 
 
 func _handle_door(door: Node3D, max_rotation: float) -> void:
-	var door_body: StaticBody3D = door as StaticBody3D
-	var door_mesh: MeshInstance3D = door.get_parent() as MeshInstance3D
-	
 	if Input.is_action_just_pressed("interact"):
+		var door_mesh: MeshInstance3D = door.get_parent() as MeshInstance3D
+		var door_body: StaticBody3D = door as StaticBody3D
 		door_body.set_collision_layer_value(1, false)
 		var tween: Tween = get_tree().create_tween()
 		var target_rotation: float = deg_to_rad(0.0)
@@ -24,4 +23,3 @@ func _handle_door(door: Node3D, max_rotation: float) -> void:
 		await tween.finished
 		door_body.set_collision_layer_value(1, true)
 		
-	
