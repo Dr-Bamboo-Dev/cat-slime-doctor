@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://t1ixhdcedg1s"]
 
-[ext_resource type="ArrayMesh" uid="uid://n6no5oy7l0bf" path="res://scenes/items/milk/milk_carton.res" id="1_517v5"]
-[ext_resource type="ArrayMesh" uid="uid://ctugtvhnpbqyx" path="res://scenes/items/milk/milk_lid.res" id="2_j75mg"]
+[ext_resource type="ArrayMesh" uid="uid://dlwnutpvgbcrw" path="res://scenes/items/milk/lid.res" id="1_517v5"]
+[ext_resource type="ArrayMesh" uid="uid://dcb4ynm36cs25" path="res://scenes/items/milk/carton.res" id="2_j75mg"]
 
-[node name="Milk" type="Node3D" unique_id=1340413837]
+[node name="Milk" type="Node3D" unique_id=1190064905]
 
-[node name="CartonMesh" type="MeshInstance3D" parent="." unique_id=1335998267]
-transform = Transform3D(0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0)
+[node name="Lid" type="MeshInstance3D" parent="." unique_id=749328065]
+transform = Transform3D(0.4110137, 0, 0, 0, 0.4110137, 0, 0, 0, 0.4110137, 0.059912376, 0.41737235, 0)
 mesh = ExtResource("1_517v5")
 
-[node name="LidMesh" type="MeshInstance3D" parent="." unique_id=2121439388]
-transform = Transform3D(0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0)
+[node name="Carton" type="MeshInstance3D" parent="." unique_id=1524098007]
+transform = Transform3D(0.4110137, 0, 0, 0, 0.4110137, 0, 0, 0, 0.4110137, 0.025008667, 0.17421988, 0)
 mesh = ExtResource("2_j75mg")

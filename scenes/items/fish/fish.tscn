@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b4perfmqd7vo7"]
+
+[ext_resource type="ArrayMesh" uid="uid://b0hja7bglehh5" path="res://scenes/items/fish/fish.res" id="1_pnd24"]
+
+[node name="Fish" type="Node3D" unique_id=1178097709]
+
+[node name="FishMesh" type="MeshInstance3D" parent="." unique_id=1086193992]
+transform = Transform3D(-1.2674212e-08, -0.28995216, 0, 0.28995216, -1.2674212e-08, 0, 0, 0, 0.28995216, 0, 0, 0)
+mesh = ExtResource("1_pnd24")
