@@ -3,11 +3,7 @@
 [ext_resource type="ArrayMesh" uid="uid://n6no5oy7l0bf" path="res://scenes/items/milk/milk_carton.res" id="1_517v5"]
 [ext_resource type="ArrayMesh" uid="uid://ctugtvhnpbqyx" path="res://scenes/items/milk/milk_lid.res" id="2_j75mg"]
 
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_517v5"]
-points = PackedVector3Array(-0.15500003, 0, -0.15500003, -0.15500003, 0, 0.15500003, -0.15500003, 0.51538974, -0.15500003, 0.15500003, 0, -0.15500003, 0.15500003, 0, 0.15500003, -0.15500003, 0.51538974, 0.15500003, -0.005765468, 0.6999763, -0.15500003, 0.15500003, 0.51538974, -0.15500003, 0.15500003, 0.51538974, 0.15500003, -0.005765468, 0.6999763, 0.15500003, 0.005735114, 0.6999763, -0.15500003, 0.12377548, 0.5965832, -0.04287687, 0.13682362, 0.58404446, -0.02476117, 0.14161807, 0.57945377, 0, 0.13682362, 0.58404446, 0.024730816, 0.12377548, 0.5965832, 0.042846516, 0.005735114, 0.6999763, 0.15500003, 0.070278004, 0.64803994, 0, 0.0750421, 0.64344925, -0.02476117, 0.08809027, 0.6309105, -0.04287687, 0.10593286, 0.6137811, -0.049522333, 0.09033576, 0.62878644, -0.037536226, 0.07473865, 0.64379185, 0, 0.09033576, 0.62878644, 0.03750588, 0.10593286, 0.6137811, 0.049491987, 0.08809027, 0.6309105, 0.042846516, 0.0750421, 0.64344925, 0.024730816)
-
-[node name="Milk" type="RigidBody3D" unique_id=1328994526]
-collision_layer = 4
+[node name="Milk" type="Node3D" unique_id=1340413837]
 
 [node name="CartonMesh" type="MeshInstance3D" parent="." unique_id=1335998267]
 transform = Transform3D(0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0)
@@ -16,7 +12,3 @@ mesh = ExtResource("1_517v5")
 [node name="LidMesh" type="MeshInstance3D" parent="." unique_id=2121439388]
 transform = Transform3D(0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0)
 mesh = ExtResource("2_j75mg")
-
-[node name="MilkCollisionShape" type="CollisionShape3D" parent="." unique_id=841028184]
-transform = Transform3D(0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0, 0.41218942, 0, 0, 0)
-shape = SubResource("ConvexPolygonShape3D_517v5")

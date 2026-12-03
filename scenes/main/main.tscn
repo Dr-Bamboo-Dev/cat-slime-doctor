@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://4g43h5qrl88f"]
 
 [ext_resource type="PackedScene" uid="uid://dh2n5risntr85" path="res://assets/models/room.blend" id="1_k2fmo"]
+[ext_resource type="Script" uid="uid://bmyh643imp5wf" path="res://scenes/main/drop_area.gd" id="2_l3cfh"]
 [ext_resource type="PackedScene" uid="uid://c8ntps14dd8um" path="res://scenes/player/player.tscn" id="3_6q06x"]
 [ext_resource type="Script" uid="uid://dqmfvt4srs46" path="res://scenes/main/root_input_manager.gd" id="4_l3cfh"]
+[ext_resource type="PackedScene" uid="uid://t1ixhdcedg1s" path="res://scenes/items/milk/milk.tscn" id="5_ow5a4"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ow5a4"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -26,6 +28,12 @@ albedo_color = Color(0.5233333, 1, 0.35000002, 1)
 [sub_resource type="BoxMesh" id="BoxMesh_of6l5"]
 material = SubResource("StandardMaterial3D_vdlbn")
 size = Vector3(70.3298, 1, 73.52624)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_of6l5"]
+size = Vector3(1.6107788, 0.41638184, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0jm15"]
+size = Vector3(0.86279297, 1.2306519, 0.95251465)
 
 [node name="Main" type="Node3D" unique_id=790361966]
 
@@ -61,6 +69,37 @@ omni_range = 10.935625
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Environment" unique_id=467128635]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7983265, -0.5962956, 6.654854)
 mesh = SubResource("BoxMesh_of6l5")
+
+[node name="InteractionAreas" type="Node3D" parent="Environment" unique_id=1540874927]
+
+[node name="CounterDropArea" type="Area3D" parent="Environment/InteractionAreas" unique_id=1821590801 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.794887, 0.9581554, 4.3026857)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea" unique_id=2072362312]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea" unique_id=893093653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3053894, 0.19158936, 0)
+shape = SubResource("BoxShape3D_of6l5")
+
+[node name="FridgeDropArea" type="Area3D" parent="Environment/InteractionAreas" unique_id=615492047 node_paths=PackedStringArray("marker", "current_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.008671, 0.9029459, 1.6618085)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+current_item = NodePath("Marker3D/Milk")
+accepted_items = Array[StringName]([&"Milk"])
+metadata/_custom_type_script = "uid://bmyh643imp5wf"
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/FridgeDropArea" unique_id=411149105]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Milk" parent="Environment/InteractionAreas/FridgeDropArea/Marker3D" unique_id=1328994526 instance=ExtResource("5_ow5a4")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/FridgeDropArea" unique_id=887668469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.068603516, -0.24877346, 0.08355713)
+shape = SubResource("BoxShape3D_0jm15")
 
 [node name="Player" parent="." unique_id=369868341 instance=ExtResource("3_6q06x")]
 transform = Transform3D(0.0885226, 0, 0.99607414, 0, 1, 0, -0.99607414, 0, 0.0885226, 9.003986, 0.02588123, 7.3683577)

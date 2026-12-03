@@ -1,9 +1,28 @@
 extends RayCast3D
 
+@export var item_marker: Marker3D
+var held_item: Node3D
+
+
 func _process(_delta: float) -> void:
 	var collider: Node3D = get_collider()
 	if collider:
+		if collider is DropArea:
+			if held_item:
+				if Input.is_action_just_pressed(&"interact"):
+					if collider.drop_item(held_item) == true:
+						held_item = null
+			else:
+				if collider.current_item:
+					if Input.is_action_just_pressed(&"interact"):
+						_pickup_item(collider.current_item)
+						collider.current_item = null
+						return
+						
+			return
+		
 		var collider_parent: Node3D = collider.get_parent()
+		
 		if "PantryDoor" in collider_parent.name:
 			_handle_door(collider, deg_to_rad(100.0))
 		elif "FridgeDoor" in collider_parent.name:
@@ -20,6 +39,13 @@ func _process(_delta: float) -> void:
 				_handle_sink(collider, deg_to_rad(70.0))
 			else:
 				_handle_sink(collider, deg_to_rad(-70.0))
+
+
+func _pickup_item(item: Node3D) -> void:
+	held_item = item
+	held_item.reparent(item_marker)
+	held_item.position = Vector3.ZERO
+	held_item.rotation = Vector3.ZERO
 
 
 func _handle_sink(knob: Node3D, max_rotation: float) -> void:
