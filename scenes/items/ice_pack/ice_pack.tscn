@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://da45mricmyutg"]
+
+[ext_resource type="ArrayMesh" uid="uid://22bsob47ycrf" path="res://scenes/items/ice_pack/ice_pack.res" id="1_yf7cs"]
+
+[node name="IcePack" type="Node3D" unique_id=441227706]
+
+[node name="PackMesh" type="MeshInstance3D" parent="." unique_id=1495581346]
+transform = Transform3D(0.2535549, 0, 0, 0, 0.2535549, 0, 0, 0, 0.2535549, 0, 0, 0)
+mesh = ExtResource("1_yf7cs")

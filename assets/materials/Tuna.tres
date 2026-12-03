@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d4n05fqo1lebp"]
+
+[resource]
+resource_name = "Tuna"
+cull_mode = 2
+albedo_color = Color(0.90633535, 0.54430836, 0.48935306, 1)
+roughness = 0.5
