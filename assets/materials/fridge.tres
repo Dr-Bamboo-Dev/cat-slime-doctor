@@ -2,5 +2,6 @@
 
 [resource]
 resource_name = "fridge"
+cull_mode = 2
 albedo_color = Color(0.91138774, 0.91138774, 0.91138774, 1)
-roughness = 0.5
+roughness = 0.27692306

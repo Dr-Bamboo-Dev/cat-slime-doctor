@@ -2,5 +2,5 @@
 
 [resource]
 resource_name = "cat_tree"
-albedo_color = Color(0.6075947, 0.6075947, 0.6075947, 1)
-roughness = 0.5
+cull_mode = 2
+albedo_color = Color(0.53668755, 0.60760385, 0.5927975, 1)
