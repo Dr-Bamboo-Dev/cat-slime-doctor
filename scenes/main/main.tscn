@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://bmyh643imp5wf" path="res://scenes/main/drop_area.gd" id="2_l3cfh"]
 [ext_resource type="PackedScene" uid="uid://c8ntps14dd8um" path="res://scenes/player/player.tscn" id="3_6q06x"]
 [ext_resource type="PackedScene" uid="uid://c4ep83i222l4q" path="res://scenes/items/hot_pack/hot_pack.tscn" id="3_hujxm"]
+[ext_resource type="PackedScene" uid="uid://bv7pwu0ukppvv" path="res://scenes/items/tuna_can/tuna_can.tscn" id="3_yyfjg"]
 [ext_resource type="Script" uid="uid://dqmfvt4srs46" path="res://scenes/main/root_input_manager.gd" id="4_l3cfh"]
 [ext_resource type="PackedScene" uid="uid://t1ixhdcedg1s" path="res://scenes/items/milk/milk.tscn" id="5_ow5a4"]
 [ext_resource type="PackedScene" uid="uid://da45mricmyutg" path="res://scenes/items/ice_pack/ice_pack.tscn" id="5_yyfjg"]
@@ -32,7 +33,10 @@ material = SubResource("StandardMaterial3D_vdlbn")
 size = Vector3(70.3298, 1, 73.52624)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_of6l5"]
-size = Vector3(0.6516571, 0.113464355, 1)
+size = Vector3(0.3946762, 0.06564331, 0.54345703)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yyfjg"]
+size = Vector3(0.37319183, 0.056854248, 0.54345703)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6q06x"]
 size = Vector3(0.6516571, 0.12387085, 0.68408203)
@@ -83,6 +87,51 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7983265, -0.5962956, 6.6548
 mesh = SubResource("BoxMesh_of6l5")
 
 [node name="InteractionAreas" type="Node3D" parent="Environment" unique_id=1540874927]
+
+[node name="PantryDropArea1" type="Area3D" parent="Environment/InteractionAreas" unique_id=779560104 node_paths=PackedStringArray("marker", "current_item")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.49993417, 1.0621092, 9.014911)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+current_item = NodePath("Marker3D/TunaCan")
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/PantryDropArea1" unique_id=2136386274]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.12926388, -0.03351617, 0.20986748)
+
+[node name="TunaCan" parent="Environment/InteractionAreas/PantryDropArea1/Marker3D" unique_id=1516789851 instance=ExtResource("3_yyfjg")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/PantryDropArea1" unique_id=1913667887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.113788605, -0.0010149479, 0.22827148)
+shape = SubResource("BoxShape3D_of6l5")
+
+[node name="PantryDropArea3" type="Area3D" parent="Environment/InteractionAreas" unique_id=700407674 node_paths=PackedStringArray("marker", "current_item")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.49993417, 1.0621092, 8.584241)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+current_item = NodePath("Marker3D/TunaCan")
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/PantryDropArea3" unique_id=1877263369]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.12926388, -0.03351617, 0.20986748)
+
+[node name="TunaCan" parent="Environment/InteractionAreas/PantryDropArea3/Marker3D" unique_id=450111098 instance=ExtResource("3_yyfjg")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/PantryDropArea3" unique_id=1799221025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.113788605, -0.0021588802, 0.22827148)
+shape = SubResource("BoxShape3D_of6l5")
+
+[node name="PantryDropArea2" type="Area3D" parent="Environment/InteractionAreas" unique_id=1653553834 node_paths=PackedStringArray("marker", "current_item")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.49993417, 1.0621092, 8.2834015)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+current_item = NodePath("Marker3D/TunaCan")
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/PantryDropArea2" unique_id=1915698770]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.20358276, -0.03351617, 0.20986748)
+
+[node name="TunaCan" parent="Environment/InteractionAreas/PantryDropArea2/Marker3D" unique_id=2102653958 instance=ExtResource("3_yyfjg")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/PantryDropArea2" unique_id=697522834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.21072674, -0.0031062365, 0.22827148)
+shape = SubResource("BoxShape3D_yyfjg")
 
 [node name="CounterDropArea1" type="Area3D" parent="Environment/InteractionAreas" unique_id=1821590801 node_paths=PackedStringArray("marker")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.794887, 0.9581554, 4.3026857)
