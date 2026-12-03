@@ -59,7 +59,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/milk/Carton.res",
+"save_to_file/fallback_path": "res://scenes/items/milk/carton.res",
 "save_to_file/path": "uid://dcb4ynm36cs25"
 },
 "milk_Cube_003": {
@@ -68,7 +68,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/milk/milk_Cube_003.res",
+"save_to_file/fallback_path": "res://scenes/items/milk/lid.res",
 "save_to_file/path": "uid://dlwnutpvgbcrw"
 }
 }

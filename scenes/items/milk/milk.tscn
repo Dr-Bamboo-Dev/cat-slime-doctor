@@ -6,9 +6,9 @@
 [node name="Milk" type="Node3D" unique_id=1190064905]
 
 [node name="Lid" type="MeshInstance3D" parent="." unique_id=749328065]
-transform = Transform3D(0.4110137, 0, 0, 0, 0.4110137, 0, 0, 0, 0.4110137, 0.059912376, 0.41737235, 0)
+transform = Transform3D(0.4110137, 0, 0, 0, 0.4110137, 0, 0, 0, 0.4110137, 0.059912376, 0.24496266, 0)
 mesh = ExtResource("1_517v5")
 
 [node name="Carton" type="MeshInstance3D" parent="." unique_id=1524098007]
-transform = Transform3D(0.4110137, 0, 0, 0, 0.4110137, 0, 0, 0, 0.4110137, 0.025008667, 0.17421988, 0)
+transform = Transform3D(0.4110137, 0, 0, 0, 0.4110137, 0, 0, 0, 0.4110137, 0.025008667, 0.0018101931, 0)
 mesh = ExtResource("2_j75mg")

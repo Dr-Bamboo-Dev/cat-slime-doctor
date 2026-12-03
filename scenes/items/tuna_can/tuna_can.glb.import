@@ -56,7 +56,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna_can_Cylinder_001.res",
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/lid_1_closed.res",
 "save_to_file/path": "uid://cxnt86uexs4cj"
 },
 "tuna_can_Cylinder_002": {
@@ -65,7 +65,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna_can_Cylinder_002.res",
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/lid_2_bent.res",
 "save_to_file/path": "uid://bc3b87ruulbt3"
 },
 "tuna_can_Cylinder_003": {
@@ -74,7 +74,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna_can_Cylinder_003.res",
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/lid_3_bent.res",
 "save_to_file/path": "uid://bu3dwi14mcsn6"
 },
 "tuna_can_Cylinder_004": {
@@ -83,7 +83,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna_can_Cylinder_004.res",
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/lid_4_bent.res",
 "save_to_file/path": "uid://t3oi0nno5vm"
 },
 "tuna_can_Cylinder_005": {
@@ -92,7 +92,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna_can_Cylinder_005.res",
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna.res",
 "save_to_file/path": "uid://bdls5dkf7aklw"
 },
 "tuna_can_Vert_001": {
@@ -101,7 +101,7 @@ _subresources={
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://scenes/items/tuna_can/tuna_can_Vert_001.res",
+"save_to_file/fallback_path": "res://scenes/items/tuna_can/tab.res",
 "save_to_file/path": "uid://b2gulmvqltcy4"
 }
 }
