@@ -13,4 +13,3 @@ func drop_item(item: Node3D) -> bool:
 	current_item.rotation = Vector3.ZERO
 	current_item.position = Vector3.ZERO
 	return true
-	#return false
