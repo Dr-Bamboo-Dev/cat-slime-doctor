@@ -1,31 +1,31 @@
 [gd_scene format=3 uid="uid://de0gur1i74yct"]
 
 [ext_resource type="PackedScene" uid="uid://dqc7srikx04ut" path="res://assets/models/jaret_full.glb" id="1_5b055"]
-[ext_resource type="PackedScene" uid="uid://b4perfmqd7vo7" path="res://scenes/items/fish/Fish.tscn" id="2_aap84"]
-[ext_resource type="PackedScene" uid="uid://bv7pwu0ukppvv" path="res://scenes/items/tuna_can/tuna_can.tscn" id="3_aap84"]
-[ext_resource type="PackedScene" uid="uid://t1ixhdcedg1s" path="res://scenes/items/milk/milk.tscn" id="4_wderm"]
+[ext_resource type="PackedScene" uid="uid://b4perfmqd7vo7" path="res://scenes/items/fish/fish.tscn" id="3_aap84"]
+[ext_resource type="PackedScene" uid="uid://c4ep83i222l4q" path="res://scenes/items/hot_pack/hot_pack.tscn" id="4_wderm"]
 [ext_resource type="PackedScene" uid="uid://co5as1604xrpc" path="res://scenes/items/baby_bottle/baby_bottle.tscn" id="5_ato15"]
-[ext_resource type="PackedScene" uid="uid://dofyqwrdlil2p" path="res://scenes/items/ice-pack/ice_pack.tscn" id="6_beyum"]
-[ext_resource type="PackedScene" uid="uid://dq51fwqbgwhvy" path="res://scenes/items/hot-pack/hot_pack.tscn" id="7_jtb71"]
+[ext_resource type="PackedScene" uid="uid://da45mricmyutg" path="res://scenes/items/ice_pack/ice_pack.tscn" id="5_beyum"]
+[ext_resource type="PackedScene" uid="uid://t1ixhdcedg1s" path="res://scenes/items/milk/milk.tscn" id="6_beyum"]
+[ext_resource type="PackedScene" uid="uid://bv7pwu0ukppvv" path="res://scenes/items/tuna_can/tuna_can.tscn" id="7_jtb71"]
 
 [node name="ItemScaleTest" type="Node3D" unique_id=288020480]
 
 [node name="jaret_full" parent="." unique_id=254835238 instance=ExtResource("1_5b055")]
 
-[node name="Fish" parent="." unique_id=1384179490 instance=ExtResource("2_aap84")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5953992, 1.2791817, 0.23715448)
+[node name="BabyBottle" parent="." unique_id=1469259024 instance=ExtResource("5_ato15")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.693961, 1.2774422, 0.089119956)
 
-[node name="TunaCan" parent="." unique_id=358516182 instance=ExtResource("3_aap84")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8763476, 1.2949612, 0.11863229)
+[node name="Fish" parent="." unique_id=1178097709 instance=ExtResource("3_aap84")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26603425, 1.3572931, 0.18431395)
 
-[node name="Milk" parent="." unique_id=1328994526 instance=ExtResource("4_wderm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8581138, 1.334764, 0.14715713)
+[node name="HotPack" parent="." unique_id=1666521728 instance=ExtResource("4_wderm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26417702, 1.5038939, 0.0012124479)
 
-[node name="BabyBottle" parent="." unique_id=1875162152 instance=ExtResource("5_ato15")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.626234, 1.3131957, 0.13224411)
+[node name="IcePack" parent="." unique_id=441227706 instance=ExtResource("5_beyum")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.784768, 0)
 
-[node name="IcePack" parent="." unique_id=822881744 instance=ExtResource("6_beyum")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0082426965, 1.7851378, -0.009127498)
+[node name="Milk" parent="." unique_id=1190064905 instance=ExtResource("6_beyum")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88022566, 1.1209688, 0.113860905)
 
-[node name="HotPack" parent="." unique_id=173052720 instance=ExtResource("7_jtb71")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23225608, 1.5352213, 0)
+[node name="TunaCan" parent="." unique_id=1516789851 instance=ExtResource("7_jtb71")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8410544, 1.3268218, 0.09068003)

@@ -1,27 +1,42 @@
 [gd_scene format=3 uid="uid://bv7pwu0ukppvv"]
 
-[ext_resource type="ArrayMesh" uid="uid://cq2atlxtfh1kc" path="res://scenes/items/tuna_can/tuna-can-lid.res" id="1_uoryt"]
-[ext_resource type="ArrayMesh" uid="uid://dxegjx7f2jm08" path="res://scenes/items/tuna_can/tuna-can-tab.res" id="2_jkyl1"]
-[ext_resource type="ArrayMesh" uid="uid://d3646a3p7m7gd" path="res://scenes/items/tuna_can/tuna-can.res" id="3_wfke6"]
+[ext_resource type="ArrayMesh" uid="uid://b2g2n6h8jr4t4" path="res://scenes/items/tuna_can/can.res" id="1_ewve7"]
+[ext_resource type="ArrayMesh" uid="uid://b2gulmvqltcy4" path="res://scenes/items/tuna_can/tab.res" id="2_vrtmy"]
+[ext_resource type="ArrayMesh" uid="uid://cxnt86uexs4cj" path="res://scenes/items/tuna_can/lid_1_closed.res" id="3_maca4"]
+[ext_resource type="ArrayMesh" uid="uid://bc3b87ruulbt3" path="res://scenes/items/tuna_can/lid_2_bent.res" id="4_krtua"]
+[ext_resource type="ArrayMesh" uid="uid://bu3dwi14mcsn6" path="res://scenes/items/tuna_can/lid_3_bent.res" id="5_evakx"]
+[ext_resource type="ArrayMesh" uid="uid://t3oi0nno5vm" path="res://scenes/items/tuna_can/lid_4_bent.res" id="6_r7fqf"]
+[ext_resource type="ArrayMesh" uid="uid://bdls5dkf7aklw" path="res://scenes/items/tuna_can/tuna.res" id="7_bn58e"]
 
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ogivc"]
-points = PackedVector3Array(0.31348637, 0.56189996, 0.6495651, -0.045087453, 5.551115e-17, -0.7219646, -0.31589487, 0, -0.6541214, 0.3157535, 5.551115e-17, 0.6542628, -0.6494248, 0.56189996, 0.31348637, 0.62711304, 0.56189996, -0.3805618, -0.3807021, 0.56189996, -0.62711304, -0.7219646, 1.110223e-16, 0.044946115, 0.7219646, 1.110223e-16, -0.044946115, -0.38192058, 0.0011285512, 0.6289794, 0.62711304, 0.56189996, 0.3805618, -0.04476372, 0.56189996, 0.7167809, -0.62711304, 0.56189996, -0.3807021, 0.38192058, 0.0011285512, -0.6289794, 0.04476372, 0.56189996, -0.7167809, -0.62903255, 0.0011676518, -0.3818674, 0.6291202, 0.0011285512, 0.3817798, -0.3807021, 0.56189996, 0.62697273, 0.7167809, 0.56189996, 0.044623397, -0.6291202, 0.0011285512, 0.3817798, -0.7167809, 0.56189996, -0.04476372, 0.045087453, 5.551115e-17, 0.7219646, 0.3807021, 0.56189996, -0.62697273, 0.6291202, 0.0011285512, -0.3817798, 0.3807021, 0.56189996, 0.62697273, -0.62711304, 0.56189996, 0.3805618, 0.38192058, 0.0011285512, 0.6289794, -0.3818674, 0.0011676518, -0.62903255, -0.04476372, 0.56189996, -0.7167809, -0.045087453, 5.551115e-17, 0.7219646, 0.045087453, 5.551115e-17, -0.7219646, -0.7219646, -5.551115e-17, -0.045087453)
+[node name="TunaCan" type="Node3D" unique_id=1516789851]
 
-[node name="TunaCan" type="RigidBody3D" unique_id=358516182]
-collision_layer = 4
+[node name="Can" type="MeshInstance3D" parent="." unique_id=1814018987]
+transform = Transform3D(0.09872016, 0, 0, 0, 0.09872016, 0, 0, 0, 0.09872016, 0, 0, 0)
+mesh = ExtResource("1_ewve7")
 
-[node name="LidMesh" type="MeshInstance3D" parent="." unique_id=2046857775]
-transform = Transform3D(0.08113177, 0, 0, 0, 0.08113177, 0, 0, 0, 0.08113177, 0, 0, 0)
-mesh = ExtResource("1_uoryt")
+[node name="Tab" type="MeshInstance3D" parent="." unique_id=537748056]
+transform = Transform3D(0.0977545, 0, 0.013774149, 0, 0.09872016, 0, -0.013774149, 0, 0.0977545, -0.0422387, 0.055468537, 0.043792006)
+mesh = ExtResource("2_vrtmy")
 
-[node name="TabMesh" type="MeshInstance3D" parent="." unique_id=1989928015]
-transform = Transform3D(0.08113177, 0, 0, 0, 0.08113177, 0, 0, 0, 0.08113177, 0, 0, 0)
-mesh = ExtResource("2_jkyl1")
+[node name="LidClosed" type="MeshInstance3D" parent="." unique_id=1887875286]
+transform = Transform3D(0.09872016, 0, 0, 0, 0.09872016, 0, 0, 0, 0.09872016, 0.046834756, 0.055468544, -0.046834756)
+mesh = ExtResource("3_maca4")
 
-[node name="CanMesh" type="MeshInstance3D" parent="." unique_id=1461422768]
-transform = Transform3D(0.08113177, 0, 0, 0, 0.08113177, 0, 0, 0, 0.08113177, 0, 0, 0)
-mesh = ExtResource("3_wfke6")
+[node name="LidBent1" type="MeshInstance3D" parent="." unique_id=926182782]
+transform = Transform3D(0.09872016, 0, 0, 0, 0.09872016, 0, 0, 0, 0.09872016, 0.046834756, 0.055468544, -0.046834756)
+visible = false
+mesh = ExtResource("4_krtua")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="." unique_id=1898234102]
-transform = Transform3D(0.08113177, 0, 0, 0, 0.08113177, 0, 0, 0, 0.08113177, 0, 0, 0)
-shape = SubResource("ConvexPolygonShape3D_ogivc")
+[node name="LidBent2" type="MeshInstance3D" parent="." unique_id=626629428]
+transform = Transform3D(0.09872016, 0, 0, 0, 0.09872016, 0, 0, 0, 0.09872016, 0.046834756, 0.055468544, -0.046834756)
+visible = false
+mesh = ExtResource("5_evakx")
+
+[node name="LidBent3" type="MeshInstance3D" parent="." unique_id=836854453]
+transform = Transform3D(0.09872016, 0, 0, 0, 0.09872016, 0, 0, 0, 0.09872016, 0.046834756, 0.055468544, -0.046834756)
+visible = false
+mesh = ExtResource("6_r7fqf")
+
+[node name="Tuna" type="MeshInstance3D" parent="." unique_id=901240818]
+transform = Transform3D(0.09872016, 0, 0, 0, 0.09872016, 0, 0, 0, 0.09872016, 0, -0.0051396615, 0)
+mesh = ExtResource("7_bn58e")
