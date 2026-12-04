@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ct5jeinktuck0"]
+
+[resource]
+resource_name = "Inner Ear"
+cull_mode = 2
+albedo_color = Color(0.7341639, 0.29462576, 0.3931468, 1)
