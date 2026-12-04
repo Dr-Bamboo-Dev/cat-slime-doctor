@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://de0gur1i74yct"]
 
 [ext_resource type="PackedScene" uid="uid://dqc7srikx04ut" path="res://assets/models/jaret_full.glb" id="1_5b055"]
-[ext_resource type="PackedScene" uid="uid://b4perfmqd7vo7" path="res://scenes/items/fish/fish.tscn" id="3_aap84"]
+[ext_resource type="PackedScene" uid="uid://c7g0bmh055fu2" path="res://scenes/items/fish/fish.tscn" id="3_aap84"]
 [ext_resource type="PackedScene" uid="uid://c4ep83i222l4q" path="res://scenes/items/hot_pack/hot_pack.tscn" id="4_wderm"]
 [ext_resource type="PackedScene" uid="uid://co5as1604xrpc" path="res://scenes/items/baby_bottle/baby_bottle.tscn" id="5_ato15"]
 [ext_resource type="PackedScene" uid="uid://da45mricmyutg" path="res://scenes/items/ice_pack/ice_pack.tscn" id="5_beyum"]

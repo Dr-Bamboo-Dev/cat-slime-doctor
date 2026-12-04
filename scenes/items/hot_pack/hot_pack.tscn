@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c4ep83i222l4q"]
 
-[ext_resource type="ArrayMesh" uid="uid://dssfp2xb0n5c" path="res://scenes/items/hot_pack/hot-pack.res" id="1_d2ftr"]
+[ext_resource type="ArrayMesh" uid="uid://128h1n7xyndf" path="res://scenes/items/hot_pack/hot-pack.res" id="1_d2ftr"]
 
 [node name="HotPack" type="Node3D" unique_id=1666521728]
 
