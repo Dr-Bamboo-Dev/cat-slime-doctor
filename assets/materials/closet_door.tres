@@ -3,4 +3,4 @@
 [resource]
 resource_name = "closet_door"
 cull_mode = 2
-albedo_color = Color(0.8714546, 0.8246377, 0.85974526, 1)
+albedo_color = Color(0.57533246, 0.60922873, 0.6363357, 1)

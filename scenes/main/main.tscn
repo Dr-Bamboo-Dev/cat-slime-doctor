@@ -23,7 +23,7 @@ tonemap_mode = 4
 adjustment_enabled = true
 adjustment_brightness = 1.12
 adjustment_contrast = 0.925
-adjustment_saturation = 1.27
+adjustment_saturation = 1.05
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vdlbn"]
 albedo_color = Color(0.5233333, 1, 0.35000002, 1)
@@ -52,7 +52,7 @@ size = Vector3(0.86279297, 1.2306519, 0.95251465)
 [node name="Environment" type="Node3D" parent="." unique_id=784983624]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" unique_id=1876496025]
-transform = Transform3D(-0.5384279, 0.6687807, 0.51266736, 0.7903037, 0.18963805, 0.58262974, 0.2924303, 0.71886706, -0.63064635, 17.489346, 0, 0)
+transform = Transform3D(-0.6362736, 0.70617664, 0.31059754, -0.60849166, -0.7068783, 0.36063957, 0.47422978, 0.040469415, 0.87947047, 17.489346, 11, 0)
 light_color = Color(1, 0.90588236, 0.8117647, 1)
 shadow_enabled = true
 shadow_blur = 2.98
@@ -83,7 +83,7 @@ shadow_opacity = 0.64
 omni_range = 10.935625
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Environment" unique_id=467128635]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7983265, -0.5962956, 6.654854)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7983265, -0.55230093, 6.654854)
 mesh = SubResource("BoxMesh_of6l5")
 
 [node name="InteractionAreas" type="Node3D" parent="Environment" unique_id=1540874927]
