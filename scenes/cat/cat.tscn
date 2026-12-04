@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://db8qq4phhhhot"]
+
+[ext_resource type="Script" uid="uid://cqdkrwiofoxjx" path="res://scenes/cat/cat.gd" id="1_hyd08"]
+[ext_resource type="ArrayMesh" uid="uid://d1o00vi7fioyx" path="res://scenes/cat/cat_head.res" id="2_hyd08"]
+[ext_resource type="ArrayMesh" uid="uid://dnkqgnbqken2o" path="res://scenes/cat/cat_ears.res" id="3_bryel"]
+
+[node name="Cat" type="Node3D" unique_id=1799576332]
+script = ExtResource("1_hyd08")
+
+[node name="Head" type="MeshInstance3D" parent="." unique_id=154181742]
+transform = Transform3D(0.19928986, 0, 0, 0, 0.19928986, 0, 0, 0, 0.19928986, 0, 0, 0)
+mesh = ExtResource("2_hyd08")
+
+[node name="Ears" type="MeshInstance3D" parent="." unique_id=1205922103]
+transform = Transform3D(0.19928986, 0, 0, 0, 0.19928986, 0, 0, 0, 0.19928986, 0, 0.27501142, 0)
+mesh = ExtResource("3_bryel")
