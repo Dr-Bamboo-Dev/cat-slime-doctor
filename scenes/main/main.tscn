@@ -63,7 +63,7 @@ environment = SubResource("Environment_yyfjg")
 [node name="room" parent="Environment" unique_id=1116255017 instance=ExtResource("1_k2fmo")]
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Environment" unique_id=1305404186]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.396052, 2.6222641, 7.0247216)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2569394, 2.6222641, 7.535735)
 light_color = Color(0.94, 0.88407004, 0.7802, 1)
 light_energy = 0.366
 light_size = 0.337
@@ -73,7 +73,7 @@ shadow_opacity = 0.55
 omni_range = 10.935625
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="Environment" unique_id=96504289]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4257393, 2.4100657, 2.5418437)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.10605, 2.4100657, 2.3542817)
 light_color = Color(0.9411765, 0.88235295, 0.78039217, 1)
 light_energy = 0.524
 light_size = 0.337
