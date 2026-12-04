@@ -38,8 +38,8 @@ size = Vector3(0.3946762, 0.06564331, 0.54345703)
 [sub_resource type="BoxShape3D" id="BoxShape3D_yyfjg"]
 size = Vector3(0.37319183, 0.056854248, 0.54345703)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_6q06x"]
-size = Vector3(0.6516571, 0.12387085, 0.68408203)
+[sub_resource type="BoxShape3D" id="BoxShape3D_b1x3f"]
+size = Vector3(0.246, 0.01, 0.32983398)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ow5a4"]
 size = Vector3(0.38611984, 0.18888855, 0.3988037)
@@ -134,43 +134,316 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.21072674, -0.0031062365, 0
 shape = SubResource("BoxShape3D_yyfjg")
 
 [node name="CounterDropArea1" type="Area3D" parent="Environment/InteractionAreas" unique_id=1821590801 node_paths=PackedStringArray("marker")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.794887, 0.9581554, 4.3026857)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.440519, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
 accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea1" unique_id=2072362312]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea1" unique_id=893093653]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014701843, 0.044140816, 0)
-shape = SubResource("BoxShape3D_of6l5")
+shape = SubResource("BoxShape3D_b1x3f")
 
-[node name="CounterDropArea2" type="Area3D" parent="Environment/InteractionAreas" unique_id=484680750 node_paths=PackedStringArray("marker")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.540141, 0.9581554, 4.3026857)
+[node name="CounterDropArea2" type="Area3D" parent="Environment/InteractionAreas" unique_id=144868035 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.690774, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
 accepted_items = Array[StringName]([&"Milk"])
 
-[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea2" unique_id=1482624703]
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea2" unique_id=784997475]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea2" unique_id=1803009248]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014701843, 0.040130615, 0)
-shape = SubResource("BoxShape3D_of6l5")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea2" unique_id=1918419102]
+shape = SubResource("BoxShape3D_b1x3f")
 
-[node name="CounterDropArea3" type="Area3D" parent="Environment/InteractionAreas" unique_id=1972563435 node_paths=PackedStringArray("marker")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.239936, 0.9581554, 4.3026857)
+[node name="CounterDropArea3" type="Area3D" parent="Environment/InteractionAreas" unique_id=871642021 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9427395, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
 accepted_items = Array[StringName]([&"Milk"])
 
-[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea3" unique_id=3917821]
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea3" unique_id=1665040985]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea3" unique_id=861223241]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014701843, 0.045333862, 0.15795898)
-shape = SubResource("BoxShape3D_6q06x")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea3" unique_id=1071185648]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea4" type="Area3D" parent="Environment/InteractionAreas" unique_id=1968724538 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1930265, 0.9581554, 3.9564009)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea4" unique_id=983361706]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea4" unique_id=1947015906]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea5" type="Area3D" parent="Environment/InteractionAreas" unique_id=1304483650 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.44354, 0.9581554, 3.9564009)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea5" unique_id=701036319]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea5" unique_id=2076312592]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea6" type="Area3D" parent="Environment/InteractionAreas" unique_id=2062945790 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6945224, 0.9581554, 3.9564009)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea6" unique_id=531367281]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea6" unique_id=1854401000]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea7" type="Area3D" parent="Environment/InteractionAreas" unique_id=861955226 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.945232, 0.9581554, 3.9564009)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea7" unique_id=2033237700]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea7" unique_id=1409476556]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea8" type="Area3D" parent="Environment/InteractionAreas" unique_id=1520292715 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.440519, 0.9581554, 4.624324)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea8" unique_id=686232396]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea8" unique_id=716287539]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea9" type="Area3D" parent="Environment/InteractionAreas" unique_id=1759029760 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.690774, 0.9581554, 4.624324)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea9" unique_id=785856514]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea9" unique_id=355499641]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea10" type="Area3D" parent="Environment/InteractionAreas" unique_id=673266620 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9427395, 0.9581554, 4.624324)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea10" unique_id=1423224266]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea10" unique_id=785998698]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea11" type="Area3D" parent="Environment/InteractionAreas" unique_id=907640401 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1930265, 0.9581554, 4.624324)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea11" unique_id=1012535340]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea11" unique_id=1213198507]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea12" type="Area3D" parent="Environment/InteractionAreas" unique_id=958318288 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.44354, 0.9581554, 4.624324)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea12" unique_id=2018012108]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea12" unique_id=107040858]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea13" type="Area3D" parent="Environment/InteractionAreas" unique_id=1234401369 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6945224, 0.9581554, 4.624324)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea13" unique_id=193278672]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea13" unique_id=726600340]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea14" type="Area3D" parent="Environment/InteractionAreas" unique_id=588635252 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.945232, 0.9581554, 4.624324)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea14" unique_id=972633326]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea14" unique_id=1383599301]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea15" type="Area3D" parent="Environment/InteractionAreas" unique_id=1432446850 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.195736, 0.9581554, 4.624324)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea15" unique_id=1941029197]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea15" unique_id=479506784]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea16" type="Area3D" parent="Environment/InteractionAreas" unique_id=316980263 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.449354, 0.9581554, 4.624324)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea16" unique_id=1960572870]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea16" unique_id=1972828607]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea17" type="Area3D" parent="Environment/InteractionAreas" unique_id=658197323 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.440519, 0.9581554, 4.2897916)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea17" unique_id=1812163833]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea17" unique_id=1374967785]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea18" type="Area3D" parent="Environment/InteractionAreas" unique_id=1492240239 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.690774, 0.9581554, 4.2897916)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea18" unique_id=1312015851]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea18" unique_id=2123366144]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea19" type="Area3D" parent="Environment/InteractionAreas" unique_id=629454890 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9427395, 0.9581554, 4.2897916)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea19" unique_id=1657898557]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea19" unique_id=1631364110]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea20" type="Area3D" parent="Environment/InteractionAreas" unique_id=62009889 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1930265, 0.9581554, 4.2897916)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea20" unique_id=923827486]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea20" unique_id=1759941378]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea21" type="Area3D" parent="Environment/InteractionAreas" unique_id=115913370 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.44354, 0.9581554, 4.2897916)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea21" unique_id=93153126]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea21" unique_id=1023543510]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea22" type="Area3D" parent="Environment/InteractionAreas" unique_id=1810649604 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6945224, 0.9581554, 4.2897916)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea22" unique_id=1047821585]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea22" unique_id=1296213259]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea23" type="Area3D" parent="Environment/InteractionAreas" unique_id=1452823455 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.945232, 0.9581554, 4.2897916)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea23" unique_id=1219569660]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea23" unique_id=807934545]
+shape = SubResource("BoxShape3D_b1x3f")
+
+[node name="CounterDropArea24" type="Area3D" parent="Environment/InteractionAreas" unique_id=2085192575 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.196315, 0.9581554, 4.2897916)
+script = ExtResource("2_l3cfh")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"Milk"])
+
+[node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea24" unique_id=1110955738]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+gizmo_extents = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/InteractionAreas/CounterDropArea24" unique_id=2091721438]
+shape = SubResource("BoxShape3D_b1x3f")
 
 [node name="MicrowaveDropArea" type="Area3D" parent="Environment/InteractionAreas" unique_id=1169007654 node_paths=PackedStringArray("marker")]
 transform = Transform3D(0.30727252, 0, 0.9516216, 0, 1, 0, -0.9516216, 0, 0.30727252, 9.03161, 0.98632085, 4.0356674)
