@@ -2,5 +2,5 @@
 
 [resource]
 resource_name = "scratch_post"
+cull_mode = 2
 albedo_color = Color(0.86015576, 0.86076117, 0.8041959, 1)
-roughness = 0.5

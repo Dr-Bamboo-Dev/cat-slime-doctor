@@ -2,4 +2,5 @@
 
 [resource]
 resource_name = "window_sill"
+cull_mode = 2
 albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)

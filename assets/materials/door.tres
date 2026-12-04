@@ -2,5 +2,5 @@
 
 [resource]
 resource_name = "door"
+cull_mode = 2
 albedo_color = Color(0.51264846, 0.3579161, 0.32047755, 1)
-roughness = 0.5
