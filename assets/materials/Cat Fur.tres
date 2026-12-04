@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dk1te5bbs1fn2"]
+
+[resource]
+resource_name = "Cat Fur"
+cull_mode = 2
+albedo_color = Color(0.69619167, 0.503815, 0.33746353, 1)
+roughness = 0.9076923

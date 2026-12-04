@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://dqmfvt4srs46" path="res://scenes/main/root_input_manager.gd" id="4_l3cfh"]
 [ext_resource type="PackedScene" uid="uid://t1ixhdcedg1s" path="res://scenes/items/milk/milk.tscn" id="5_ow5a4"]
 [ext_resource type="PackedScene" uid="uid://da45mricmyutg" path="res://scenes/items/ice_pack/ice_pack.tscn" id="5_yyfjg"]
+[ext_resource type="PackedScene" uid="uid://db8qq4phhhhot" path="res://scenes/cat/cat.tscn" id="9_b1x3f"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ow5a4"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -510,3 +511,6 @@ transform = Transform3D(0.0885226, 0, 0.99607414, 0, 1, 0, -0.99607414, 0, 0.088
 
 [node name="RootInputManager" type="Node" parent="." unique_id=270997427]
 script = ExtResource("4_l3cfh")
+
+[node name="Cat" parent="." unique_id=1799576332 instance=ExtResource("9_b1x3f")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.3098433, 1.2986971, 4.859285)
