@@ -1,0 +1,1 @@
+class_name Sun extends DirectionalLight3D

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://4g43h5qrl88f"]
 
+[ext_resource type="Script" uid="uid://l3jntos8vcsu" path="res://scenes/main/lights.gd" id="1_a8run"]
 [ext_resource type="PackedScene" uid="uid://dh2n5risntr85" path="res://assets/models/room.blend" id="1_k2fmo"]
 [ext_resource type="Script" uid="uid://bmyh643imp5wf" path="res://scenes/main/drop_area.gd" id="2_l3cfh"]
 [ext_resource type="PackedScene" uid="uid://c8ntps14dd8um" path="res://scenes/player/player.tscn" id="3_6q06x"]
@@ -12,6 +13,7 @@
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ow5a4"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_bottom_color = Color(0.69803923, 0.85882354, 0.5372549, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
 [sub_resource type="Sky" id="Sky_hujxm"]
@@ -52,18 +54,21 @@ size = Vector3(0.86279297, 1.2306519, 0.95251465)
 
 [node name="Environment" type="Node3D" parent="." unique_id=784983624]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" unique_id=1876496025]
-transform = Transform3D(-0.6362736, 0.70617664, 0.31059754, -0.60849166, -0.7068783, 0.36063957, 0.47422978, 0.040469415, 0.87947047, 17.489346, 11, 0)
+[node name="Lights" type="Node3D" parent="Environment" unique_id=1759309782 node_paths=PackedStringArray("sun", "world_environment")]
+script = ExtResource("1_a8run")
+sun = NodePath("Sun")
+world_environment = NodePath("WorldEnvironment")
+
+[node name="Sun" type="DirectionalLight3D" parent="Environment/Lights" unique_id=1876496025]
+transform = Transform3D(-0.6362736, 0.7061765, 0.31059736, -0.60849166, -0.7068784, 0.3606396, 0.47422978, 0.040469516, 0.8794705, 17.489346, 11, 0)
 light_color = Color(1, 0.90588236, 0.8117647, 1)
 shadow_enabled = true
 shadow_blur = 2.98
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment" unique_id=132968214]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment/Lights" unique_id=132968214]
 environment = SubResource("Environment_yyfjg")
 
-[node name="room" parent="Environment" unique_id=1116255017 instance=ExtResource("1_k2fmo")]
-
-[node name="OmniLight3D" type="OmniLight3D" parent="Environment" unique_id=1305404186]
+[node name="OmniLight3D" type="OmniLight3D" parent="Environment/Lights" unique_id=1305404186]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2569394, 2.6222641, 7.535735)
 light_color = Color(0.94, 0.88407004, 0.7802, 1)
 light_energy = 0.366
@@ -73,7 +78,7 @@ shadow_enabled = true
 shadow_opacity = 0.55
 omni_range = 10.935625
 
-[node name="OmniLight3D2" type="OmniLight3D" parent="Environment" unique_id=96504289]
+[node name="OmniLight3D2" type="OmniLight3D" parent="Environment/Lights" unique_id=96504289]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.10605, 2.4100657, 2.3542817)
 light_color = Color(0.9411765, 0.88235295, 0.78039217, 1)
 light_energy = 0.524
@@ -82,6 +87,8 @@ light_specular = 0.0
 shadow_enabled = true
 shadow_opacity = 0.64
 omni_range = 10.935625
+
+[node name="room" parent="Environment" unique_id=1116255017 instance=ExtResource("1_k2fmo")]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Environment" unique_id=467128635]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7983265, -0.55230093, 6.654854)
