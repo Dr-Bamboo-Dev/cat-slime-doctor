@@ -8,7 +8,10 @@ class_name DropArea extends Area3D
 func drop_item(item: Node3D) -> bool:
 	if current_item:
 		return false
-	#if item.name in accepted_items:
+	if accepted_items.size() > 0:
+		if not item.name in accepted_items:
+			print("Item not accepted")
+			return false
 	current_item = item
 	current_item.reparent(marker)
 	current_item.rotation = Vector3.ZERO

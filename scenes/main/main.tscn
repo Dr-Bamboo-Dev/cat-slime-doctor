@@ -138,7 +138,6 @@ shape = SubResource("BoxShape3D_yyfjg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.440519, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea1" unique_id=2072362312]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -151,7 +150,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.690774, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea2" unique_id=784997475]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -164,7 +162,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9427395, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea3" unique_id=1665040985]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -177,7 +174,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1930265, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea4" unique_id=983361706]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -190,7 +186,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.44354, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea5" unique_id=701036319]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -203,7 +198,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6945224, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea6" unique_id=531367281]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -216,7 +210,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.945232, 0.9581554, 3.9564009)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea7" unique_id=2033237700]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -229,7 +222,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.440519, 0.9581554, 4.624324)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea8" unique_id=686232396]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -242,7 +234,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.690774, 0.9581554, 4.624324)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea9" unique_id=785856514]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -255,7 +246,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9427395, 0.9581554, 4.624324)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea10" unique_id=1423224266]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -268,7 +258,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1930265, 0.9581554, 4.624324)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea11" unique_id=1012535340]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -281,7 +270,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.44354, 0.9581554, 4.624324)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea12" unique_id=2018012108]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -294,7 +282,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6945224, 0.9581554, 4.624324)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea13" unique_id=193278672]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -307,7 +294,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.945232, 0.9581554, 4.624324)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea14" unique_id=972633326]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -320,7 +306,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.195736, 0.9581554, 4.624324)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea15" unique_id=1941029197]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -333,7 +318,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.449354, 0.9581554, 4.624324)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea16" unique_id=1960572870]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -346,7 +330,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.440519, 0.9581554, 4.2897916)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea17" unique_id=1812163833]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -359,7 +342,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.690774, 0.9581554, 4.2897916)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea18" unique_id=1312015851]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -372,7 +354,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9427395, 0.9581554, 4.2897916)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea19" unique_id=1657898557]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -385,7 +366,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1930265, 0.9581554, 4.2897916)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea20" unique_id=923827486]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -398,7 +378,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.44354, 0.9581554, 4.2897916)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea21" unique_id=93153126]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -411,7 +390,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6945224, 0.9581554, 4.2897916)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea22" unique_id=1047821585]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -424,7 +402,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.945232, 0.9581554, 4.2897916)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea23" unique_id=1219569660]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
@@ -437,7 +414,6 @@ shape = SubResource("BoxShape3D_b1x3f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.196315, 0.9581554, 4.2897916)
 script = ExtResource("2_l3cfh")
 marker = NodePath("Marker3D")
-accepted_items = Array[StringName]([&"Milk"])
 
 [node name="Marker3D" type="Marker3D" parent="Environment/InteractionAreas/CounterDropArea24" unique_id=1110955738]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)

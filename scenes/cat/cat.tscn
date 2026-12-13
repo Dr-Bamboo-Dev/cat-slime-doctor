@@ -3,6 +3,11 @@
 [ext_resource type="Script" uid="uid://cqdkrwiofoxjx" path="res://scenes/cat/cat.gd" id="1_hyd08"]
 [ext_resource type="ArrayMesh" uid="uid://d1o00vi7fioyx" path="res://scenes/cat/cat_head.res" id="2_hyd08"]
 [ext_resource type="ArrayMesh" uid="uid://dnkqgnbqken2o" path="res://scenes/cat/cat_ears.res" id="3_bryel"]
+[ext_resource type="Script" uid="uid://bmyh643imp5wf" path="res://scenes/main/drop_area.gd" id="4_bryel"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_t8swq"]
+height = 0.12023926
+radius = 0.15234375
 
 [node name="Cat" type="Node3D" unique_id=1799576332]
 script = ExtResource("1_hyd08")
@@ -14,3 +19,17 @@ mesh = ExtResource("2_hyd08")
 [node name="Ears" type="MeshInstance3D" parent="." unique_id=1205922103]
 transform = Transform3D(0.19928986, 0, 0, 0, 0.19928986, 0, 0, 0, 0.19928986, 0, 0.27501142, 0)
 mesh = ExtResource("3_bryel")
+
+[node name="DropArea" type="Area3D" parent="." unique_id=343018986 node_paths=PackedStringArray("marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28250575, -0.03156233)
+script = ExtResource("4_bryel")
+marker = NodePath("Marker3D")
+accepted_items = Array[StringName]([&"HotPack", &"IcePack"])
+metadata/_custom_type_script = "uid://bmyh643imp5wf"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DropArea" unique_id=148498340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012145996, 0)
+shape = SubResource("CylinderShape3D_t8swq")
+
+[node name="Marker3D" type="Marker3D" parent="DropArea" unique_id=1825413449]
+gizmo_extents = 0.08
