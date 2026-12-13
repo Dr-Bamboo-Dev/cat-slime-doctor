@@ -1,4 +1,6 @@
+@icon("res://assets/textures/Icons/cat.svg")
 extends Node3D
+class_name Cat
 
 const expressions:Dictionary[StringName,Vector3] = {
 	&"happy": Vector3(0.0, 0.0, 0.0),
@@ -18,7 +20,7 @@ const expressions:Dictionary[StringName,Vector3] = {
 	&"disagreeable": Vector3(0.0, 0.75, 0.0),
 	&"warm_smile": Vector3(0.75, 0.75, 0.0),
 }
-var expressions_array:Array[StringName] = []
+static var expressions_array:Array[StringName] = []
 var current_expression:StringName = &"happy" :
 	set(new_expression):
 		current_expression = new_expression

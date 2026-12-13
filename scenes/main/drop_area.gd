@@ -1,3 +1,4 @@
+@icon("res://assets/textures/Icons/archive_arrow_down.svg")
 class_name DropArea extends Area3D
 
 @export var marker: Marker3D
