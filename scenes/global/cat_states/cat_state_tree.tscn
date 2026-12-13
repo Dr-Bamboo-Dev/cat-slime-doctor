@@ -1,71 +1,84 @@
 [gd_scene format=3 uid="uid://dhvojot0vq8bg"]
 
 [ext_resource type="Script" uid="uid://bgd2frm3txj7e" path="res://scenes/global/cat_states/state_tree.gd" id="1_voj52"]
-[ext_resource type="Script" uid="uid://lwrg05qdvj3y" path="res://scenes/global/cat_states/cat_state.gd" id="2_hym3e"]
-[ext_resource type="Script" uid="uid://b1lvw8gdr8kk1" path="res://scenes/global/cat_states/state_machine.gd" id="2_wqo7j"]
+[ext_resource type="Script" uid="uid://diodi5wqsqqwy" path="res://scenes/global/cat_states/mood_state_machine.gd" id="2_esiyf"]
+[ext_resource type="Script" uid="uid://c0u6henlv72bo" path="res://scenes/global/cat_states/mood_states/waking.gd" id="3_qo53w"]
+[ext_resource type="Script" uid="uid://cmdecfqgv1t1e" path="res://scenes/global/cat_states/mood_states/hot.gd" id="4_esiyf"]
+[ext_resource type="Script" uid="uid://bcqqasi4djil0" path="res://scenes/global/cat_states/mood_states/cold.gd" id="5_jj15e"]
+[ext_resource type="Script" uid="uid://b3tox507qv0wm" path="res://scenes/global/cat_states/mood_states/hungry.gd" id="6_n14sw"]
+[ext_resource type="Script" uid="uid://7athm6j5idup" path="res://scenes/global/cat_states/mood_states/disagreeable.gd" id="7_sp0e2"]
+[ext_resource type="Script" uid="uid://bctrs1lphlups" path="res://scenes/global/cat_states/mood_states/eating.gd" id="8_vvjwx"]
+[ext_resource type="Script" uid="uid://bkmyouykpmqsx" path="res://scenes/global/cat_states/mood_states/elated.gd" id="9_ab2hg"]
+[ext_resource type="Script" uid="uid://dppdrb7affisn" path="res://scenes/global/cat_states/mood_states/drowsy.gd" id="10_w8kip"]
+[ext_resource type="Script" uid="uid://pcw8ipg13f4l" path="res://scenes/global/cat_states/mood_states/asleep.gd" id="11_ttuit"]
+[ext_resource type="Script" uid="uid://bwj6h5hmp0wce" path="res://scenes/global/cat_states/mood_states/happy.gd" id="12_h00is"]
+[ext_resource type="Script" uid="uid://cwrqsx4gfwowk" path="res://scenes/global/cat_states/health_states/very_sick.gd" id="13_3ykrg"]
+[ext_resource type="Script" uid="uid://lbrgi61cvaj5" path="res://scenes/global/cat_states/health_state_machine.gd" id="13_esiyf"]
+[ext_resource type="Script" uid="uid://y63v7ovvxuxl" path="res://scenes/global/cat_states/health_states/sick.gd" id="14_xrriv"]
+[ext_resource type="Script" uid="uid://boai7cdcl7qio" path="res://scenes/global/cat_states/health_states/healthy.gd" id="15_qxsc7"]
 
 [node name="CatStateTree" type="Node" unique_id=723925522]
 script = ExtResource("1_voj52")
 metadata/_custom_type_script = "uid://bgd2frm3txj7e"
 
 [node name="MoodStateMachine" type="Node" parent="." unique_id=626320085 node_paths=PackedStringArray("initial_state")]
-script = ExtResource("2_wqo7j")
-initial_state = NodePath("Weary")
+script = ExtResource("2_esiyf")
+initial_state = NodePath("Waking")
 metadata/_custom_type_script = "uid://b1lvw8gdr8kk1"
 
-[node name="Weary" type="Node" parent="MoodStateMachine" unique_id=2109436387]
-script = ExtResource("2_hym3e")
+[node name="Waking" type="Node" parent="MoodStateMachine" unique_id=2109436387]
+script = ExtResource("3_qo53w")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Hot" type="Node" parent="MoodStateMachine" unique_id=1196882952]
-script = ExtResource("2_hym3e")
+script = ExtResource("4_esiyf")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Cold" type="Node" parent="MoodStateMachine" unique_id=1526232908]
-script = ExtResource("2_hym3e")
+script = ExtResource("5_jj15e")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Hungry" type="Node" parent="MoodStateMachine" unique_id=155907666]
-script = ExtResource("2_hym3e")
+script = ExtResource("6_n14sw")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Disagreeable" type="Node" parent="MoodStateMachine" unique_id=1158393263]
-script = ExtResource("2_hym3e")
+script = ExtResource("7_sp0e2")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Eating" type="Node" parent="MoodStateMachine" unique_id=1389219973]
-script = ExtResource("2_hym3e")
+script = ExtResource("8_vvjwx")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Elated" type="Node" parent="MoodStateMachine" unique_id=151445344]
-script = ExtResource("2_hym3e")
+script = ExtResource("9_ab2hg")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Drowsy" type="Node" parent="MoodStateMachine" unique_id=1879278053]
-script = ExtResource("2_hym3e")
+script = ExtResource("10_w8kip")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Asleep" type="Node" parent="MoodStateMachine" unique_id=1980893938]
-script = ExtResource("2_hym3e")
+script = ExtResource("11_ttuit")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Happy" type="Node" parent="MoodStateMachine" unique_id=2080966007]
-script = ExtResource("2_hym3e")
+script = ExtResource("12_h00is")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="HealthStateMachine" type="Node" parent="." unique_id=1869402677 node_paths=PackedStringArray("initial_state")]
-script = ExtResource("2_wqo7j")
+script = ExtResource("13_esiyf")
 initial_state = NodePath("VerySick")
 metadata/_custom_type_script = "uid://b1lvw8gdr8kk1"
 
 [node name="VerySick" type="Node" parent="HealthStateMachine" unique_id=1363904189]
-script = ExtResource("2_hym3e")
+script = ExtResource("13_3ykrg")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Sick" type="Node" parent="HealthStateMachine" unique_id=804990415]
-script = ExtResource("2_hym3e")
+script = ExtResource("14_xrriv")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"
 
 [node name="Healthy" type="Node" parent="HealthStateMachine" unique_id=170941532]
-script = ExtResource("2_hym3e")
+script = ExtResource("15_qxsc7")
 metadata/_custom_type_script = "uid://lwrg05qdvj3y"

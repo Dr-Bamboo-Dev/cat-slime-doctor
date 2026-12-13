@@ -1,6 +1,7 @@
 extends Node
 class_name State
 
+signal request_state_change(new_state)
 
 #-----------------------------------------
 # Inherited Functions

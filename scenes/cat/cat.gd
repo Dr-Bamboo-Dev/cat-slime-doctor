@@ -35,12 +35,12 @@ var current_expression:StringName = &"happy" :
 func _init() -> void:
 	expressions_array = expressions.keys().duplicate()
 
-func _input(event: InputEvent) -> void:
-	# For debugging perposes
-	if event.is_action_pressed("interact"):
-		var current_expression_index:int = expressions_array.find(current_expression)
-		current_expression = expressions_array[(current_expression_index + 1)%expressions.size()]
-		#print(current_expression)
+#func _input(event: InputEvent) -> void:
+#	# For debugging perposes
+#	if event.is_action_pressed("interact"):
+#		var current_expression_index:int = expressions_array.find(current_expression)
+#		current_expression = expressions_array[(current_expression_index + 1)%expressions.size()]
+#		#print(current_expression)
 
 #-----------------------------------------
 # Local Functions

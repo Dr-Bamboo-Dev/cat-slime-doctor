@@ -3,6 +3,7 @@ extends State
 class_name CatState
 
 static var cat:Cat = null
+static var health_state_name:StringName = &""
 
 #-----------------------------------------
 # Inherited Functions
