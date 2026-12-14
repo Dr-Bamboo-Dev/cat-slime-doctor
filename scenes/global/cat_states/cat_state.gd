@@ -1,4 +1,3 @@
-@icon("res://assets/textures/Icons/gears.svg")
 extends State
 class_name CatState
 

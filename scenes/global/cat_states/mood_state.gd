@@ -1,6 +1,8 @@
+@icon("uid://dcpuj4vosjkfn")
 extends Node
 class_name State
 
+@warning_ignore("unused_signal")
 signal request_state_change(new_state)
 
 #-----------------------------------------

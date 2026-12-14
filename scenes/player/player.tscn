@@ -14,15 +14,16 @@ physics_interpolation_mode = 1
 collision_layer = 2
 script = ExtResource("1_8afob")
 
-[node name="CameraController" type="Node3D" parent="." unique_id=451361065 node_paths=PackedStringArray("player", "camera", "raycast")]
+[node name="CameraController" type="Node3D" parent="." unique_id=451361065 node_paths=PackedStringArray("player", "player_cam", "raycast")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5915844, 0)
 script = ExtResource("2_dovo2")
 player = NodePath("..")
-camera = NodePath("Camera3D")
+player_cam = NodePath("PlayerCamera")
 raycast = NodePath("RayCast3D")
 
-[node name="Camera3D" type="Camera3D" parent="CameraController" unique_id=2046189343]
+[node name="PlayerCamera" type="Camera3D" parent="CameraController" unique_id=2046189343]
 physics_interpolation_mode = 2
+cull_mask = 1
 fov = 60.0
 
 [node name="RayCast3D" type="RayCast3D" parent="CameraController" unique_id=254067436 node_paths=PackedStringArray("item_marker")]
@@ -42,7 +43,26 @@ shape = SubResource("CapsuleShape3D_of6l5")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 visible = false
 
-[node name="AnimationPlayer" parent="jaret_full" index="1" unique_id=1270951483]
+[node name="Skeleton3D" parent="jaret_full/Armature" parent_id_path=PackedInt32Array(1428202799, 43219749) index="1" unique_id=1625963462]
+bones/0/skin_scale = Vector3(1, 1, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
+bones/2/skin_scale = Vector3(1, 1, 1)
+bones/3/skin_scale = Vector3(1, 1, 1)
+bones/4/skin_scale = Vector3(1, 1, 1)
+bones/5/skin_scale = Vector3(1, 1, 1)
+bones/6/skin_scale = Vector3(1, 1, 1)
+bones/7/skin_scale = Vector3(1, 1, 1)
+bones/8/skin_scale = Vector3(1, 1, 1)
+bones/9/skin_scale = Vector3(1, 1, 1)
+bones/10/skin_scale = Vector3(1, 1, 1)
+bones/11/skin_scale = Vector3(1, 1, 1)
+bones/12/skin_scale = Vector3(1, 1, 1)
+bones/13/skin_scale = Vector3(1, 1, 1)
+bones/14/skin_scale = Vector3(1, 1, 1)
+bones/15/skin_scale = Vector3(1, 1, 1)
+bones/16/skin_scale = Vector3(1, 1, 1)
+
+[node name="AnimationPlayer" parent="jaret_full" index="1" unique_id=1037531660]
 autoplay = &"idle"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1971576374]

@@ -1,9 +1,12 @@
 [gd_scene format=3 uid="uid://co5as1604xrpc"]
 
+[ext_resource type="Script" uid="uid://c1r8m4vemvbrp" path="res://scenes/items/item.gd" id="1_yc276"]
 [ext_resource type="ArrayMesh" uid="uid://ct8ixr8ktrrxc" path="res://scenes/items/baby_bottle/lid.res" id="2_3gk8f"]
 [ext_resource type="ArrayMesh" uid="uid://dvggw180wfplh" path="res://scenes/items/baby_bottle/bottle.res" id="3_x7r25"]
 
-[node name="BabyBottle" type="Node3D" unique_id=184944079]
+[node name="BabyBottle" type="Node3D" unique_id=833161996]
+script = ExtResource("1_yc276")
+metadata/_custom_type_script = "uid://c1r8m4vemvbrp"
 
 [node name="BottleMesh" type="MeshInstance3D" parent="." unique_id=289863765]
 transform = Transform3D(0.06184594, 0, 0, 0, 0.06184594, 0, 0, 0, 0.06184594, 0, 0, 0)

@@ -1,4 +1,4 @@
-@icon("res://assets/textures/Icons/head_with_gear.svg")
+@icon("uid://hdj8dosgx45b")
 extends Node
 class_name StateMachine
 

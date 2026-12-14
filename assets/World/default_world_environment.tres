@@ -1,0 +1,17 @@
+[gd_resource type="Environment" format=3 uid="uid://2ims1s3ifgms"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ow5a4"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_hujxm"]
+sky_material = SubResource("ProceduralSkyMaterial_ow5a4")
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_hujxm")
+tonemap_mode = 4
+adjustment_enabled = true
+adjustment_brightness = 1.12
+adjustment_contrast = 0.925
+adjustment_saturation = 1.27

@@ -32,4 +32,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012145996, 0)
 shape = SubResource("CylinderShape3D_t8swq")
 
 [node name="Marker3D" type="Marker3D" parent="DropArea" unique_id=1825413449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0107911825, 0)
 gizmo_extents = 0.08

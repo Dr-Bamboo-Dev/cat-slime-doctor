@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://c4ep83i222l4q"]
 
 [ext_resource type="ArrayMesh" uid="uid://128h1n7xyndf" path="res://scenes/items/hot_pack/hot-pack.res" id="1_d2ftr"]
+[ext_resource type="Script" uid="uid://c1r8m4vemvbrp" path="res://scenes/items/item.gd" id="1_icd70"]
 
-[node name="HotPack" type="Node3D" unique_id=1666521728]
+[node name="HotPack" type="Node3D" unique_id=245314731]
+script = ExtResource("1_icd70")
+metadata/_custom_type_script = "uid://c1r8m4vemvbrp"
 
 [node name="PackMesh" type="MeshInstance3D" parent="." unique_id=188040100]
 transform = Transform3D(0.093064666, 0, 0, 0, 0.093064666, 0, 0, 0, 0.093064666, 0, 0, 0)

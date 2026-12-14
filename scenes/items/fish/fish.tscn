@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://c7g0bmh055fu2"]
 
+[ext_resource type="Script" uid="uid://c1r8m4vemvbrp" path="res://scenes/items/item.gd" id="1_n7waf"]
 [ext_resource type="ArrayMesh" uid="uid://b0hja7bglehh5" path="res://scenes/items/fish/fish.res" id="1_pnd24"]
 
-[node name="Fish" type="Node3D" unique_id=1178097709]
+[node name="Fish" type="Node3D" unique_id=293079704]
+script = ExtResource("1_n7waf")
+metadata/_custom_type_script = "uid://c1r8m4vemvbrp"
 
 [node name="FishMesh" type="MeshInstance3D" parent="." unique_id=1086193992]
 transform = Transform3D(-1.2674212e-08, -0.28995216, 0, 0.28995216, -1.2674212e-08, 0, 0, 0, 0.28995216, 0, 0, 0)

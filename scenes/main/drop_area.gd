@@ -1,8 +1,8 @@
-@icon("res://assets/textures/Icons/archive_arrow_down.svg")
+@icon("uid://dihevw0pccnk3")
 class_name DropArea extends Area3D
 
 @export var marker: Marker3D
-@export var current_item: Node3D = null
+@export var current_item: Item = null
 @export var accepted_items: Array[StringName] = []
 
 func drop_item(item: Node3D) -> bool:
@@ -13,6 +13,7 @@ func drop_item(item: Node3D) -> bool:
 			print("Item not accepted")
 			return false
 	current_item = item
+	current_item.being_held = false
 	current_item.reparent(marker)
 	current_item.rotation = Vector3.ZERO
 	current_item.position = Vector3.ZERO

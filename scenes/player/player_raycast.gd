@@ -1,7 +1,7 @@
 extends RayCast3D
 
 @export var item_marker: Marker3D
-var held_item: Node3D
+var held_item: Item
 
 
 func _process(_delta: float) -> void:
@@ -38,6 +38,7 @@ func _process(_delta: float) -> void:
 
 func _pickup_item(item: Node3D) -> void:
 	held_item = item
+	held_item.being_held = true
 	held_item.reparent(item_marker)
 	held_item.position = Vector3.ZERO
 	held_item.rotation = Vector3.ZERO

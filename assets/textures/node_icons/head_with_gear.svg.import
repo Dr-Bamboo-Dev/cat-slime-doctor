@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dihevw0pccnk3"
-path="res://.godot/imported/archive_arrow_down.svg-7ffa0f1c37f3c5e8d1f008f7097845a9.ctex"
+uid="uid://hdj8dosgx45b"
+path="res://.godot/imported/head_with_gear.svg-3da1cd3575306199ea1a1482b5660c3b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/Icons/archive_arrow_down.svg"
-dest_files=["res://.godot/imported/archive_arrow_down.svg-7ffa0f1c37f3c5e8d1f008f7097845a9.ctex"]
+source_file="res://assets/textures/node_icons/head_with_gear.svg"
+dest_files=["res://.godot/imported/head_with_gear.svg-3da1cd3575306199ea1a1482b5660c3b.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-@icon("res://assets/textures/Icons/subdivision.svg")
+@icon("uid://b08k1i5krlurs")
 extends Node
 class_name StateTree
 

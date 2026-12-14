@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bv7pwu0ukppvv"]
 
 [ext_resource type="ArrayMesh" uid="uid://b2g2n6h8jr4t4" path="res://scenes/items/tuna_can/can.res" id="1_ewve7"]
+[ext_resource type="Script" uid="uid://c1r8m4vemvbrp" path="res://scenes/items/item.gd" id="1_vrtmy"]
 [ext_resource type="ArrayMesh" uid="uid://b2gulmvqltcy4" path="res://scenes/items/tuna_can/tab.res" id="2_vrtmy"]
 [ext_resource type="ArrayMesh" uid="uid://cxnt86uexs4cj" path="res://scenes/items/tuna_can/lid_1_closed.res" id="3_maca4"]
 [ext_resource type="ArrayMesh" uid="uid://bc3b87ruulbt3" path="res://scenes/items/tuna_can/lid_2_bent.res" id="4_krtua"]
@@ -189,14 +190,16 @@ _data = {
 &"open": SubResource("Animation_vrtmy")
 }
 
-[node name="TunaCan" type="Node3D" unique_id=1516789851]
+[node name="TunaCan" type="Node3D" unique_id=1819682]
+script = ExtResource("1_vrtmy")
+metadata/_custom_type_script = "uid://c1r8m4vemvbrp"
 
 [node name="Can" type="MeshInstance3D" parent="." unique_id=1814018987]
 transform = Transform3D(0.09872016, 0, 0, 0, 0.09872016, 0, 0, 0, 0.09872016, 0, 0, 0)
 mesh = ExtResource("1_ewve7")
 
 [node name="Tab" type="MeshInstance3D" parent="." unique_id=537748056]
-transform = Transform3D(0.09775451, 0, 0.013774149, 0, 0.09872015, 0, -0.013774149, 0, 0.09775451, -0.0422387, 0.055468537, 0.043792006)
+transform = Transform3D(0.09775451, 0, 0.013774151, 0, 0.09872015, 0, -0.013774151, 0, 0.09775451, -0.0422387, 0.055468537, 0.043792006)
 mesh = ExtResource("2_vrtmy")
 
 [node name="LidClosed" type="MeshInstance3D" parent="." unique_id=1887875286]

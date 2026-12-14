@@ -1,4 +1,4 @@
-@icon("res://assets/textures/Icons/cat.svg")
+@icon("uid://chalat7sllma1")
 extends Node3D
 class_name Cat
 

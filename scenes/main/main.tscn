@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://4g43h5qrl88f"]
 
+[ext_resource type="Environment" uid="uid://2ims1s3ifgms" path="res://assets/World/default_world_environment.tres" id="1_a8run"]
 [ext_resource type="PackedScene" uid="uid://dh2n5risntr85" path="res://assets/models/room.blend" id="1_k2fmo"]
 [ext_resource type="Script" uid="uid://bmyh643imp5wf" path="res://scenes/main/drop_area.gd" id="2_l3cfh"]
 [ext_resource type="PackedScene" uid="uid://c8ntps14dd8um" path="res://scenes/player/player.tscn" id="3_6q06x"]
@@ -9,22 +10,6 @@
 [ext_resource type="PackedScene" uid="uid://t1ixhdcedg1s" path="res://scenes/items/milk/milk.tscn" id="5_ow5a4"]
 [ext_resource type="PackedScene" uid="uid://da45mricmyutg" path="res://scenes/items/ice_pack/ice_pack.tscn" id="5_yyfjg"]
 [ext_resource type="PackedScene" uid="uid://db8qq4phhhhot" path="res://scenes/cat/cat.tscn" id="9_b1x3f"]
-
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ow5a4"]
-sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-
-[sub_resource type="Sky" id="Sky_hujxm"]
-sky_material = SubResource("ProceduralSkyMaterial_ow5a4")
-
-[sub_resource type="Environment" id="Environment_yyfjg"]
-background_mode = 2
-sky = SubResource("Sky_hujxm")
-tonemap_mode = 4
-adjustment_enabled = true
-adjustment_brightness = 1.12
-adjustment_contrast = 0.925
-adjustment_saturation = 1.27
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vdlbn"]
 albedo_color = Color(0.5233333, 1, 0.35000002, 1)
@@ -59,7 +44,7 @@ shadow_enabled = true
 shadow_blur = 2.98
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Environment" unique_id=132968214]
-environment = SubResource("Environment_yyfjg")
+environment = ExtResource("1_a8run")
 
 [node name="room" parent="Environment" unique_id=1116255017 instance=ExtResource("1_k2fmo")]
 
@@ -483,7 +468,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.068603516, -0.24877346, 0.0
 shape = SubResource("BoxShape3D_0jm15")
 
 [node name="Player" parent="." unique_id=369868341 instance=ExtResource("3_6q06x")]
-transform = Transform3D(0.0885226, 0, 0.99607414, 0, 1, 0, -0.99607414, 0, 0.0885226, 9.003986, 0.02588123, 7.3683577)
+transform = Transform3D(-0.99607426, 0, 0.08852256, 0, 1, 0, -0.08852256, 0, -0.99607426, 2.4025903, 0.02588123, 1.9499784)
 
 [node name="RootInputManager" type="Node" parent="." unique_id=270997427]
 script = ExtResource("4_l3cfh")

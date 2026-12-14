@@ -2,8 +2,8 @@ class_name CameraController extends Node3D
 @export var player: Player
 
 @export_subgroup("Internal Nodes")
-@export var camera: Camera3D
-@export var raycast: RayCast3D
+@export var player_cam: Camera3D = null
+@export var raycast: RayCast3D = null
 
 const SENSITIVITY: float = 0.005
 

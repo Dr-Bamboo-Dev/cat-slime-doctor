@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://t1ixhdcedg1s"]
 
 [ext_resource type="ArrayMesh" uid="uid://dlwnutpvgbcrw" path="res://scenes/items/milk/lid.res" id="1_517v5"]
+[ext_resource type="Script" uid="uid://c1r8m4vemvbrp" path="res://scenes/items/item.gd" id="1_j75mg"]
 [ext_resource type="ArrayMesh" uid="uid://dcb4ynm36cs25" path="res://scenes/items/milk/carton.res" id="2_j75mg"]
 
 [sub_resource type="Animation" id="Animation_517v5"]
@@ -88,14 +89,18 @@ _data = {
 &"open": SubResource("Animation_j75mg")
 }
 
-[node name="Milk" type="Node3D" unique_id=1190064905]
+[node name="Milk" type="Node3D" unique_id=1318148194]
+script = ExtResource("1_j75mg")
+metadata/_custom_type_script = "uid://c1r8m4vemvbrp"
 
 [node name="Lid" type="MeshInstance3D" parent="." unique_id=749328065]
 transform = Transform3D(0.41101375, 0, 0, 0, 0.41101363, 0, 0, 0, 0.41101366, 0.059912376, 0.24496266, 0)
+layers = 3
 mesh = ExtResource("1_517v5")
 
 [node name="Carton" type="MeshInstance3D" parent="." unique_id=1524098007]
 transform = Transform3D(0.4110137, 0, 0, 0, 0.4110137, 0, 0, 0, 0.4110137, 0.025008667, 0.0018101931, 0)
+layers = 3
 mesh = ExtResource("2_j75mg")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1419890608]
